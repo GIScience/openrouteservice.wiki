@@ -3,9 +3,9 @@
 
 Welcome to the openrouteservice wiki!
 
-1. Installation and usage
+1. [Installation and usage](https://github.com/GIScience/openrouteservice/wiki/Installation-and-Usage)
 * Docker run (recommended)
-* Build from source
+* [Building from source](https://github.com/GIScience/openrouteservice/wiki/Building-from-Source)
 * Requirements
 
 2. Data
