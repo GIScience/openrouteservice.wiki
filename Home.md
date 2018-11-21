@@ -9,6 +9,6 @@ Welcome to the openrouteservice wiki!
 * Requirements
 
 2. Data
-3. Documentation
+3. [Documentation](https://github.com/GIScience/openrouteservice/wiki/Documentation)
 * API documentation
 * Tag Filtering
