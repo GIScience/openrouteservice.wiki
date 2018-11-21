@@ -13,23 +13,23 @@ The following tables list what tags are taken into account during the initial fi
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
 
-# Bike regular
+## Bike regular
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
 
-# Bike mountain
+## Bike mountain
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
 
-# Foot
+## Foot
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
 
-# Hiking
+## Hiking
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
 
-# Wheelchair
+## Wheelchair
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
 | motorroad=yes   | :heavy_check_mark: |
