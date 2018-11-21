@@ -1,4 +1,4 @@
-[:arrow_backward:  Installation](Installation-and-Usage)
+[:arrow_backward:  Installation and Usage](Installation-and-Usage)
 # Running with Docker
 
 We suggest using docker to install and launch openrouteservice backend. In short, run the following command under the source code tree will get everything done (for this please
