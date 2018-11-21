@@ -1,7 +1,7 @@
 [:arrow_backward:  Installation and Usage](Installation-and-Usage)
 # Building from Source
 
-**We recommend running openrouteservice using a Docker container (see [Running with Docker](https://github.com/GIScience/openrouteservice/wiki/Docker-Run))**
+**We recommend running openrouteservice using a Docker container (see [Running with Docker](Running-with-Docker))**
 
 If you need to install without Docker, on an Ubuntu 16.04 system (also generally works with newer Ubuntu versions) you can use the following steps:
 
