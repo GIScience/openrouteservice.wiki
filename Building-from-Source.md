@@ -1,4 +1,4 @@
-[<- Installation and Usage](https://github.com/GIScience/openrouteservice/wiki/Installation-and-Usage)
+[:arrow_backward:  Installation and Usage](Installation-and-Usage)
 # Building from Source
 
 **We recommend running openrouteservice using a Docker container (see [Running with Docker](https://github.com/GIScience/openrouteservice/wiki/Docker-Run))**
