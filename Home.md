@@ -1,5 +1,5 @@
 1. [Installation and usage](https://github.com/GIScience/openrouteservice/wiki/Installation-and-Usage)
-* [Running with Docker (recommended)](https://github.com/GIScience/openrouteservice/wiki/Docker-Run)
+* [Running with Docker (recommended)](https://github.com/GIScience/openrouteservice/wiki/Running-with-Docker)
 * [Building from source](https://github.com/GIScience/openrouteservice/wiki/Building-from-Source)
 * Requirements
 
