@@ -2,3 +2,13 @@
 
 
 Welcome to the openrouteservice wiki!
+
+1. Installation and usage
+* Docker run (recommended)
+* Build from source
+* Requirements
+
+2. Data
+3. Documentation
+* API documentation
+* Tag Filtering
