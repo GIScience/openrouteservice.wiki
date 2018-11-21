@@ -1,4 +1,4 @@
-[<- Installation](https://github.com/GIScience/openrouteservice/wiki/Installation-and-Usage)
+[:arrow_backward:  Installation](https://github.com/GIScience/openrouteservice/wiki/Installation-and-Usage)
 # Running with Docker
 
 We suggest using docker to install and launch openrouteservice backend. In short, run the following command under the source code tree will get everything done (for this please
