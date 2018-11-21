@@ -1,4 +1,4 @@
-[:arrow_backward: Home](../)
+[:arrow_backward: Home](./)
 # Documentation
 * API Documentation
 * [Tag Filtering](Tag-Filtering)
