@@ -1,12 +1,12 @@
 1. [Installation and usage](https://github.com/GIScience/openrouteservice/wiki/Installation-and-Usage)
-* [Running with Docker (recommended)](https://github.com/GIScience/openrouteservice/wiki/Running-with-Docker)
-* [Building from source](https://github.com/GIScience/openrouteservice/wiki/Building-from-Source)
-* Requirements
+  * [Running with Docker (recommended)](https://github.com/GIScience/openrouteservice/wiki/Running-with-Docker)
+  * [Building from source](https://github.com/GIScience/openrouteservice/wiki/Building-from-Source)
+  * Requirements
 
 2. Data
 3. [Documentation](https://github.com/GIScience/openrouteservice/wiki/Documentation)
-* API documentation
-* [Tag Filtering](https://github.com/GIScience/openrouteservice/wiki/Tag-Filtering)
+  * API documentation
+  * [Tag Filtering](https://github.com/GIScience/openrouteservice/wiki/Tag-Filtering)
 
 # Openrouteservice
 
