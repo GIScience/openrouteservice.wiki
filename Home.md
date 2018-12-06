@@ -38,4 +38,5 @@ Please note that openrouteservice uses a forked and edited version of [graphhopp
 
 ## Changelog/latest changes
 
-[Openrouteservice CHANGELOG](https://github.com/GIScience/openrouteservice/blob/master/CHANGELOG.md)
+For a list of changes in different releases and those that are scheduled for the next release, take a look at our 
+[changelog](https://github.com/GIScience/openrouteservice/blob/master/CHANGELOG.md)
