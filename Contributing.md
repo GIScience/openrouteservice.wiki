@@ -1,6 +1,6 @@
 [ :arrow_backward: Home](https://github.com/GIScience/openrouteservice/wiki)
 # Contributing
-* [Contributing Code](../Contributing-Code)
+* [Contributing Code](Contributing-Code)
 * [Contributing Translations](https://github.com/GIScience/openrouteservice/wiki/Contributing-Translations)
 * Updating OpenStreetMap
 
