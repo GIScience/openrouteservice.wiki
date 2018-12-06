@@ -32,5 +32,14 @@ The following tables list what tags are taken into account during the initial fi
 ## Wheelchair
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
-| motorroad=yes   | :heavy_check_mark: |
+| motorroad=yes   | :heavy_check_mark: | | |
+| wheelchair=[yes, designated, official, permissive, limited] | | :heavy_check_mark: | |
+| wheelchair=[private, no, restricted] | :heavy_check_mark: | | |
+| highway=steps | :heavy_check_mark: | | |
+| foot=[yes, designated, official, permissive, limited] | | :heavy_check_mark: | |
+| foot=[private, no, restricted] | :heavy_check_mark: | | |
+| sac_scale=* | :heavy_check_mark: | | |
 | sidewalk=[yes, both, left, right] | | :heavy_check_mark: |
+| sidewalk=[no, none, separate, detached] AND highway=[trunk, trunk_link, primary, primary_link, secondary, secondary_link, tertiary, tertiary_link, road] | :heavy_check_mark: | | |
+| highway=ford OR ford=* | | | :heavy_check_mark: |
+| (bicycle=[designated, official] OR horse=[designated, official]) AND [foot, access, wheelchair]=[yes, designated, official, permissive, limited] | :heavy_check_mark: | | |
