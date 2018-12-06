@@ -5,6 +5,9 @@ During the graph build process, openrouteservice looks at various tags that are 
 The following tables list what tags are taken into account during the initial filtering process. `Reject` means that the tag value indicates that the way is explicitly rejected form the graph building, `Accept` means that the tag indicates that the way should be included, and `Conditional` means that the tag is taken into account during the filtering process, but the acceptance/rejection is based on other tags and logic.
 
 **All ways are initially rejected from the graph building unless criteria for acceptance has been met!**
+
+**The order of items is important, as in many cases a more generic "catch" is introduced towards the end of processing if it has not already been explicitly rejected/accepted.**
+ 
 ## Driving car
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
@@ -24,10 +27,41 @@ The following tables list what tags are taken into account during the initial fi
 ## Foot
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
+| sac_scale!=[hiking, mountain_hiking, demanding_mountain_hiking, alpine_hiking] | :heavy_check_mark: | | |
+| foot=[yes, designated, official, permissive] | | :heavy_check_mark: | |
+| foot=[private, no, restricted, military, emergency] | | | :heavy_check_mark: |
+| access=[private, no, restricted, military, emergency] | | | :heavy_check_mark: |
+| sidewalk=[yes, both, left, right] | | :heavy_check_mark: | |
+| highway!=[footway, path, steps, pedestrian, living_street, track, residential, service, trunk, trunk_link, primary, primary_link, secondary, secondary_link, tertiary, tertiary_link, cycleway, unclassified, road] | :heavy_check_mark: | | |
+| motorroad=yes | :heavy_check_mark: | | |
+| highway=ford OR ford=* | | | :heavy_check_mark: |
+
+The following are applicable only when no highway tag has been provided for the way
+
+| Tag combination | Reject | Accept | Conditional |
+| --------------- |:------:|:------:|:-----------:|
+| route=[shuttle_train, ferry] AND (foot!=* OR foot=yes) | | :heavy_check_mark: | |
+| railway=platform | | :heavy_check_mark: | |
+| man_made=pier | | :heavy_check_mark: | |
 
 ## Hiking
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
+| foot=[yes, designated, official, permissive] | | :heavy_check_mark: | |
+| foot=[private, no, restricted, military, emergency] | | | :heavy_check_mark: |
+| access=[private, no, restricted, military, emergency] | | | :heavy_check_mark: |
+| sidewalk=[yes, both, left, right] | | :heavy_check_mark: | |
+| highway!=[footway, path, steps, pedestrian, living_street, track, residential, service, trunk, trunk_link, primary, primary_link, secondary, secondary_link, tertiary, tertiary_link, cycleway, unclassified, road] | :heavy_check_mark: | | |
+| motorroad=yes | :heavy_check_mark: | | |
+| highway=ford OR ford=* | | | :heavy_check_mark: |
+
+The following are applicable only when no highway tag has been provided for the way
+
+| Tag combination | Reject | Accept | Conditional |
+| --------------- |:------:|:------:|:-----------:|
+| route=[shuttle_train, ferry] AND (foot!=* OR foot=yes) | | :heavy_check_mark: | |
+| railway=platform | | :heavy_check_mark: | |
+| man_made=pier | | :heavy_check_mark: | |
 
 ## Wheelchair
 | Tag combination | Reject | Accept | Conditional |
@@ -43,3 +77,18 @@ The following tables list what tags are taken into account during the initial fi
 | sidewalk=[no, none, separate, detached] AND highway=[trunk, trunk_link, primary, primary_link, secondary, secondary_link, tertiary, tertiary_link, road] | :heavy_check_mark: | | |
 | highway=ford OR ford=* | | | :heavy_check_mark: |
 | (bicycle=[designated, official] OR horse=[designated, official]) AND [foot, access, wheelchair]=[yes, designated, official, permissive, limited] | :heavy_check_mark: | | |
+| highway=[bridleway, cycleway] | | :heavy_check_mark: | |
+| highway=[footway, pedestrian, living_street, residential, unclassified, service, trunk, trunk_link, primary, primary_link, secondary, secondary_link, tertiary, tertiary_link, road path, track] | | :heavy_check_mark: | |
+
+The following are applicable only when no highway tag has been provided for the way
+
+| Tag combination | Reject | Accept | Conditional |
+| --------------- |:------:|:------:|:-----------:|
+| route=[shuttle_train, ferry] AND wheelchair=[yes, designated, official, permissive, limited] | | :heavy_check_mark: | |
+| route=[shuttle_train, ferry] AND wheelchair=[private, no, restricted] | :heavy_check_mark: | | |
+| route=[shuttle_train, ferry] AND foot=[[yes, designated, official, permissive, limited] | | :heavy_check_mark: | |
+| route=[shuttle_train, ferry] AND foot=[private, no, restricted] | :heavy_check_mark: | | |
+| (public_transport=platform OR railway=platform) AND wheelchair=[yes, designated, official, permissive, limited] | | :heavy_check_mark: | |
+| (public_transport=platform OR railway=platform) AND wheelchair=[private, no, restricted] | :heavy_check_mark: | | |
+| (public_transport=platform OR railway=platform) AND foot=[yes, designated, official, permissive, limited] | | :heavy_check_mark: | |
+| (public_transport=platform OR railway=platform) AND foot=[private, no, restricted] | :heavy_check_mark: | | |
