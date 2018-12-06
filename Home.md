@@ -10,7 +10,7 @@
  * [Tag Filtering](Tag-Filtering)
 
 **4. [Contributing](Contributing)**
- * Code
+ * [Code](Contributing-Code)
  * [Translations](Contributing-Translations)
 
 # Openrouteservice
