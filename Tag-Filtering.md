@@ -8,7 +8,7 @@ The following tables list what tags are taken into account during the initial fi
 
 **The order of items is important, as in many cases a more generic "catch" is introduced towards the end of processing if it has not already been explicitly rejected/accepted.**
  
-## Driving car
+## Driving car :car:
 
 Some of the following conditions depend on the value _firstValue_ of the first encountered key from the list of: `motorcar`, `motor_vehicle`, `vehicle`, `access`.
 
@@ -25,7 +25,7 @@ Some of the following conditions depend on the value _firstValue_ of the first e
 | highway=ford OR ford=* | | | :heavy_check_mark: |
 | maxwidth<2 | :heavy_check_mark: | | |
 
-## Driving HGV
+## Driving HGV :truck: :bus: 🚜
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
 
