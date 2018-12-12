@@ -10,24 +10,31 @@ The following tables list what tags are taken into account during the initial fi
  
 ## Driving car :car:
 
+Definitions:  
+_restrictedValues_ = [private, agricultural, forestry, no, restricted, delivery, military, emergency]  
+_intendedValues_ = [yes, permissive, destination]
+
 Some of the following conditions depend on the value _firstValue_ of the first encountered key from the list of: `motorcar`, `motor_vehicle`, `vehicle`, `access`.
 
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
 | highway!=* AND route!=[shuttle_train, ferry] | :heavy_check_mark: | | |
-| highway!=* AND route==[shuttle_train, ferry] AND _firstValue_=[private, agricultural, forestry, no, restricted, delivery, military, emergency] | :heavy_check_mark: | | |
-| highway!=* AND route==[shuttle_train, ferry] AND ( _firstValue_=[yes, permissive, destination] OR _firstValue_!=* AND foot!=* AND bicycle!=* ) | | :heavy_check_mark: | |
+| highway!=* AND route==[shuttle_train, ferry] AND _firstValue_=_restrictedValues_ | :heavy_check_mark: | | |
+| highway!=* AND route==[shuttle_train, ferry] AND ( _firstValue_=_intendedValues_ OR _firstValue_!=* AND foot!=* AND bicycle!=* ) | | :heavy_check_mark: | |
 | highway=track AND tracktype=* | | | :heavy_check_mark: |
 | highway!=[motorway, motorway_link, motorroad, trunk, trunk_link, primary, primary_link, secondary, secondary_link, tertiary, tertiary_link, unclassified, residential, living_street, service, road, track] | :heavy_check_mark: | | |
 | impassable=yes OR [status, smoothness]=impassable | :heavy_check_mark: | | |
-| _firstValue_=[private, agricultural, forestry, no, restricted, delivery, military, emergency] | :heavy_check_mark: | | |
-| _firstValue_=[yes, permissive, destination] | | :heavy_check_mark: | |
+| _firstValue_=_restrictedValues_ | :heavy_check_mark: | | |
+| _firstValue_=_intendedValues_ | | :heavy_check_mark: | |
 | highway=ford OR ford=* | | | :heavy_check_mark: |
 | maxwidth<2 | :heavy_check_mark: | | |
 
 ## Driving HGV :truck: :bus: 🚜
-| Tag combination | Reject | Accept | Conditional |
-| --------------- |:------:|:------:|:-----------:|
+
+The profile differs from the above logic for driving car mostly in the definitions of  
+_restrictedValues_ = [private, no, restricted, military]  
+_intendedValues_ = [yes, permissive, designated, destination, hgv, goods, bus, agricultural, forestry, delivery]
+
 
 ## Bike regular
 | Tag combination | Reject | Accept | Conditional |
