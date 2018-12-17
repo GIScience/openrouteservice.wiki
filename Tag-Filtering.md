@@ -12,9 +12,9 @@ The following tables list what tags are taken into account during the initial fi
 
 Definitions:  
 _restrictedValues_ = [private, agricultural, forestry, no, restricted, delivery, military, emergency]  
-_intendedValues_ = [yes, permissive, destination]
-
-Some of the following conditions depend on the value _firstValue_ of the first encountered key from the list of: `motorcar`, `motor_vehicle`, `vehicle`, `access`.
+_intendedValues_ = [yes, permissive, destination]  
+_restrictions_ = [motorcar, motor_vehicle, vehicle, access]  
+_firstValue_ = value of the first encountered key from _restrictions_
 
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
@@ -31,10 +31,17 @@ Some of the following conditions depend on the value _firstValue_ of the first e
 
 ## Driving HGV :truck: :bus: 🚜
 
-The profile differs from the above logic for driving car mostly in the definitions of  
+The profile differs from the above logic for driving car in the definitions of  
+
 _restrictedValues_ = [private, no, restricted, military]  
 _intendedValues_ = [yes, permissive, designated, destination, hgv, goods, bus, agricultural, forestry, delivery]
 
+and the following addition rule:
+
+
+| Tag combination | Reject | Accept | Conditional |
+| --------------- |:------:|:------:|:-----------:|
+| _restrictions_=_restrictedValues_ AND !(_restrictions_=_intendedValues_) AND !([hgv, goods, bus, agricultural, forestry, delivery]=_intendedValues_) | :heavy_check_mark: | | |
 
 ## Bike regular
 | Tag combination | Reject | Accept | Conditional |
