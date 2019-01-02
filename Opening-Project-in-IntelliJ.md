@@ -1,3 +1,7 @@
+[:arrow_backward:  Installation and Usage](Installation-and-Usage)
+
+# Opening openrouteservice code in IntelliJ
+
 Though IntelliJ provides functionality to directly clone a repository, the steps below are the general procedure for getting openrouteservice up and running in IntelliJ:
 1. Clone the repository into a folder
 2. Open IntelliJ and Create a project from existing source (File -> New -> Project from Existing Source)
