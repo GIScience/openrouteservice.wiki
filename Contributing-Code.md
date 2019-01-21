@@ -25,11 +25,13 @@ git checkout development
 cp openrouteservice-api-tests/conf/app.config.test openrouteservice/WebContent/WEB-INF
 ```
 
-3. Set up your IDE project and import `openrouteservice` and `openrouteservice-api-tests` modules as Maven model
+3. Replace all instances of `openrouteservice-api-tests/data` with the full path, e.g. `/home/nilsnolde/.../openrouteservice-api-tests/data`.
 
-4. Configure your IDE to run `tomcat7` and set the environment variable `ORS_APP_CONIFG=app.config.test`
+4. Set up your IDE project and import `openrouteservice` and `openrouteservice-api-tests` modules as Maven model.
 
-5. You can run API tests via JUnit
+5. Configure your IDE to run `tomcat7` and set the environment variable `ORS_APP_CONIFG=app.config.test`.
+
+6. You can run API tests via JUnit.
 
 ## Integrate GraphHopper
 
