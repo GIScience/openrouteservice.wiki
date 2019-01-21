@@ -33,7 +33,19 @@ cp openrouteservice-api-tests/conf/app.config.test openrouteservice/WebContent/W
 
 ## Integrate GraphHopper
 
-If you need to make adjustments to our forked and edited [GraphHopper repository](https://github.com/GIScience/graphhopper), you will need to build the local GraphHopper project and change the `openrouteservice/pom.xml`:
+If you need to make adjustments to our forked and edited [GraphHopper repository](https://github.com/GIScience/graphhopper), follow these steps:
+
+1. Clone and checkout `ors_0.10.1`:
+
+```bash
+git clone https://github.com/GIScience/graphhopper.git
+cd graphhopper
+git checkout ors_0.10.1
+```
+
+2. Build the project to create the local snapshot.
+
+3. Change the `openrouteservice/pom.xml`:
 
 ```xml
 <!--
@@ -62,3 +74,7 @@ If you need to make adjustments to our forked and edited [GraphHopper repository
     <version>0.10-SNAPSHOT</version>
 </dependency>
 ```
+
+4. Test your new functionality and run `openrouteservice-api-tests` after rebasing your feature branch with the latest `development` branch. Adjust tests if necessary
+
+5. If successful, create a PR for both [openrouteservice](https://github.com/GIScience/openrouteservice/pulls) and [GraphHopper](https://github.com/GIScience/graphhopper/pulls) against `development` and `ors_0.10.1` branches, respectively.
