@@ -30,3 +30,35 @@ cp openrouteservice-api-tests/conf/app.config.test openrouteservice/WebContent/W
 4. Configure your IDE to run `tomcat7` and set the environment variable `ORS_APP_CONIFG=app.config.test`
 
 5. You can run API tests via JUnit
+
+## Integrate GraphHopper
+
+If you need to make adjustments to our forked and edited [GraphHopper repository](https://github.com/GIScience/graphhopper), you will need to build the local GraphHopper project and change the `openrouteservice/pom.xml`:
+
+```xml
+<!--
+<dependency>
+<groupId>com.github.GIScience.graphhopper</groupId>
+<artifactId>graphhopper-core</artifactId>
+    <version>v0.9.12</version>
+</dependency>
+
+<dependency>
+<groupId>com.github.GIScience.graphhopper</groupId>
+<artifactId>graphhopper-reader-osm</artifactId>
+<version>v0.9.12</version>
+</dependency>
+-->
+
+<dependency>
+    <groupId>com.graphhopper</groupId>
+    <artifactId>graphhopper-core</artifactId>
+    <version>0.10-SNAPSHOT</version>
+</dependency>
+
+<dependency>
+    <groupId>com.graphhopper</groupId>
+    <artifactId>graphhopper-reader-osm</artifactId>
+    <version>0.10-SNAPSHOT</version>
+</dependency>
+```
