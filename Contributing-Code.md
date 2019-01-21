@@ -1,12 +1,32 @@
 [ :arrow_backward: Contributing](Contributing)
 # Contributing Code
 
-openrouteservice is an open source project, which means that you are free to download and modify the code as you wish (as long as you follow the [license](https://github.com/GIScience/openrouteservice/blob/master/LICENSE) when you come to using it in your own services). It would be great though if when you make a cool new feature or fix an annoying bug that you could put it back into the main openrouteservice code base so that others can benefit from it.
+openrouteservice is an open source project, which means that you are free to download and modify the code as you wish (while respecting the [license](https://github.com/GIScience/openrouteservice/blob/master/LICENSE)). We highly appreciate contributions of cool new features or fixes of annoying bugs, so that the whole community can benefit from it.
 
-If you want to do contribute your improvements, please follow these steps:
+## Guidelines
 
-  1. [Fork the openrouteservice project](https://help.github.com/articles/fork-a-repo)
-  
-  2. Create a branch for the improvement from the development branch on your fork and add your contributions there.
-  
-  3. Create a [pull request](https://help.github.com/articles/using-pull-requests) to our development branch, so we can review your changes before applying them. Please write your pull request description similar to [this](http://api.coala.io/en/latest/Developers/Writing_Good_Commits.html) standard. Also please make sure to reference your pull request to the corresponding issue, for changes regarding multiple issues please create different pullrequests using different branches in your fork.
+We put together a [few guidelines](https://github.com/GIScience/openrouteservice/blob/master/CONTRIBUTE.md) to help you in the process and keep the repository clean and tidy.
+
+## Quick Setup
+
+For development it's best to use our testing settings:
+
+1. Fork the repository and checkout `development`
+
+```bash
+git clone https://github.com/user/openrouteservice.git
+cd openrouteservice
+git checkout development
+```
+
+2. Copy the test app configuration `app.config.test` to the appropriate directory:
+
+```bash
+cp openrouteservice-api-tests/conf/app.config.test openrouteservice/WebContent/WEB-INF
+```
+
+3. Set up your IDE project and import `openrouteservice` and `openrouteservice-api-tests` modules as Maven model
+
+4. Configure your IDE to run `tomcat7` and set the environment variable `ORS_APP_CONIFG=app.config.test`
+
+5. You can run API tests via JUnit
