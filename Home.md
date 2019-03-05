@@ -2,6 +2,7 @@
  * [Running with Docker (recommended)](Running-with-Docker)
  * [Building from source](Building-from-Source)
  * System Requirements
+ * [Configuration](Configuration) 
 
 **2. Data**
 
