@@ -19,7 +19,7 @@ This config file controls which geographic area is covered, which services are e
 |   ors.services.routing.mode  |   string       |   Can be either "normal" or "preparation". If "preparation" then graphs will be built and the service will be shut down afterwards.    | "normal"  |
 |   ors.services.routing.description  |   string       |      | "This is a routing file from openrouteservice"  |
 |   ors.services.routing.name  |   string       |      | "openrouteservice routing" |
-|   ors.services.routing.sources  |   list       |      | ["openrouteservice/src/main/files/heidelberg.osm.gz"] |
+|   ors.services.routing.sources  |   list       |      | ["heidelberg.osm.gz"] |
 
 # Enables or disables (true/false) the end-point. Default value is true.
         
