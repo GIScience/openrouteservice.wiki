@@ -4,17 +4,22 @@ Configuration of setting up your own **openrouteservice** instance is made with 
 This config file controls which geographic area is covered, which services are enabled and for which routing profiles graphs will be built for.
 
 # Settings
-
 | key | type | description | example value |
 |-----|------|-------------|-------|
 |  ors   |  object | describes the top level element         |   {..}     |
 |  ors.info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  {..}   |
 |   ors.services            |  object |            |    {..}    |  
+
+## Information settings
+| key | type | description | example value |
+|-----|------|-------------|-------|
 |  ors.info.base_url  |  string |            |  "https://openrouteservice.org"   |
 |  ors.info.support_mail  |  string |         |  "support@openrouteservice.org"     |
 |  ors.info.author_tag  |  string |           |  "openrouteservice"    |
 |  ors.info.content_licence  |  string |           |  "LGPL 3.0"     |
 
+
+## Routing settings
 | key | type | description | example value |
 |-----|------|-------------|-------|      
 |   ors.services.routing    |  object |             |     {..}   |
