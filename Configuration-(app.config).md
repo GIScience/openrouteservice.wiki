@@ -8,16 +8,10 @@ This config file controls which geographic area is covered, which services are e
 | key | description | example |
 |-----|-------------|---------|
 |  `ors`   |    describes the top level element         |       |
-|  `ors.info`   |             |  base_url: "https://openrouteservice.org/",<br>support_mail:"support@openrouteservice.org",<br>author_tag: "openrouteservice",<br>content_licence: "LGPL 3.0"      |
-|     |             |         |
+|  `ors.info`   | adds information used for GPX route responses            |  base_url: "https://openrouteservice.org/",<br>support_mail:"support@openrouteservice.org",<br>author_tag: "openrouteservice",<br>content_licence: "LGPL 3.0"      |
+|   `ors.services`  |             |         |
 
-- ors
 
-- ors.info
-
-- ors.services
-
-- 
 
 
 https://github.com/GIScience/openrouteservice/blob/1d2837a9d24cfad6840646069234f4f61c40bb57/openrouteservice/src/main/resources/app.config.sample
