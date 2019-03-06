@@ -2,7 +2,7 @@
  * [Running with Docker (recommended)](Running-with-Docker)
  * [Building from source](Building-from-Source)
  * System Requirements
- * [Configuration](Configuration) 
+ * [Configuration-(app.config)](Configuration-(app.config)) 
 
 **2. Data**
 
