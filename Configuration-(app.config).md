@@ -113,7 +113,7 @@ This config file controls which geographic area is covered, which services are e
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   methods    |  object |      |   [methods](#ors.services.routing.profiles.default_params.execution.methods)  |
+|   methods    |  object |      |   [methods](#orsservicesroutingprofilesdefault_paramsexecutionmethods)  |
 
 ##### ors.services.routing.profiles.default_params.execution.methods
 
@@ -141,7 +141,7 @@ This config file controls which geographic area is covered, which services are e
    
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   parameters    |  object |      |   [parameters](#ors.services.routing.profiles.profile-XXX.parameters)  |
+|   parameters    |  object |      |   [parameters](#orsservicesroutingprofilesprofile-XXXparameters)  |
 
 ##### ors.services.routing.profiles.profile-XXX.parameters
    
