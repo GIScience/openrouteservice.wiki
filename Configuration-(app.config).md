@@ -171,7 +171,7 @@ This config file controls which geographic area is covered, which services are e
 |-----|------|-------------|-------| 
 |   enabled    |  boolean |   Enables or disables (true/false) the end-point (default: true)   |   true  |
 |   maximum_range_distance    |  list |  Possible values for maximum_range_distance and maximum_range_time are an integer or a list of values specifically defined for each profile    | [{profiles: "any", value: 50000}, {profiles: "driving-car, driving-hgv", value: 100000}]   |
-|   maximum_range_time    |  [{profiles: "any", value: 18000},{profiles: "driving-car, driving-hgv", value: 3600}] |      |    |
+|   maximum_range_time    |  list |      |  [{profiles: "any", value: 18000},{profiles: "driving-car, driving-hgv", value: 3600}]   |
 |   maximum_intervals    |  number |  Maximum number of intervals/isochrones computed for each location    |   10 |
 |   maximum_locations    |  number |  Maximum number of locations in one request    |  2  |
 |   allow_compute_area    |  number |  Speficies whether area computation is allowed     | true   |
