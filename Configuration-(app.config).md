@@ -9,11 +9,14 @@ This config file controls which geographic area is covered, which services are e
 |-----|------|-------------|-------|
 |  ors   |  object | describes the top level element         |   {..}     |
 |  ors.info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  {..}   |
+|   ors.services            |  object |            |    {..}    |  
 |  ors.info.base_url  |  string |            |  "https://openrouteservice.org"   |
 |  ors.info.support_mail  |  string |         |  "support@openrouteservice.org"     |
 |  ors.info.author_tag  |  string |           |  "openrouteservice"    |
 |  ors.info.content_licence  |  string |           |  "LGPL 3.0"     |
-|   ors.services            |  object |            |    {..}    |        
+
+| key | type | description | example value |
+|-----|------|-------------|-------|      
 |   ors.services.routing    |  object |             |     {..}   |
 |   ors.services.routing.enabled  |   boolean       |   Enables or disables (true/false) the end-point. Default value is true.    | true |
 |   ors.services.routing.mode  |   string       |   Can be either "normal" or "preparation". If "preparation" then graphs will be built and the service will be shut down afterwards.    | "normal"  |
