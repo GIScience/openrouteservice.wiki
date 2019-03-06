@@ -154,6 +154,18 @@ This config file controls which geographic area is covered, which services are e
              
 ---
        
+### ors.services.isochrones
+
+---
+
+### ors.services.matrix
+
+---
+
+
+### ors.services.logging
+
+---
 
 
 https://github.com/GIScience/openrouteservice/blob/1d2837a9d24cfad6840646069234f4f61c40bb57/openrouteservice/src/main/resources/app.config.sample
