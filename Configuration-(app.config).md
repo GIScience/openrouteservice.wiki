@@ -8,7 +8,8 @@ This config file controls which geographic area is covered, which services are e
 | key | description | example |
 |-----|-------------|---------|
 |  `ors`   |    describes the top level element         |       |
-|  `ors.info`   | adds information used for GPX route responses            |  `base_url: "https://openrouteservice.org/",support_mail:"support@openrouteservice.org",author_tag: "openrouteservice",content_licence: "LGPL 3.0"`      |
+|  `ors.info`   | adds information used for GPX route responses            |  `base_url: "https://openrouteservice.org/",
+support_mail:"support@openrouteservice.org",author_tag: "openrouteservice",content_licence: "LGPL 3.0"`      |
 |   `ors.services`  |             |         |
 
 
