@@ -5,7 +5,7 @@ This config file controls which geographic area is covered, which services are e
 
 # Settings
 
-| key | description | example |
+| key | description | value example |
 |-----|-------------|---------|
 |  ors   |    describes the top level element         |       |
 |  ors.info   | adds information used for GPX route responses            |  base_url: "https://openrouteservice.org/",<br>support_mail:"support@openrouteservice.org",<br>author_tag: "openrouteservice",<br>content_licence: "LGPL 3.0"      |
