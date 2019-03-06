@@ -118,10 +118,29 @@ This config file controls which geographic area is covered, which services are e
 ---
 
 ##### ors.services.routing.profiles.profile-XXX
+   
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   parameters    |  object |      |   {..}  |
 
-      
-             
-          
+##### ors.services.routing.profiles.profile-XXX.parameters
+   
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   encoder_options    |  string |      |   "turn_costs=true|block_fords=false"  |
+|   elevation    |  boolean |      |   true  |
+|   ext_storages    |  object |      |   {..}  |
+
+##### ors.services.routing.profiles.profile-XXX.parameters.ext_storages
+   
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   WayCategory    |  object |      |   {}  |
+|   WaySurfaceType    |  object |      |   {}  |
+|   HillIndex    |  object |      |   {}  |
+|   TrailDifficulty    |  object |      |   {}  |
+
+                   
 
 
        
