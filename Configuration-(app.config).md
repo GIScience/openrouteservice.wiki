@@ -43,7 +43,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |-----|------|-------------|-------|      
 |   enabled  |   boolean       |   Enables or disables (true/false) the end-point. Default value is true.    | `true` |
 |   mode  |   string       |   Can be either "normal" or "preparation". If "preparation" then graphs will be built and the service will be shut down afterwards.    | `"normal"`  |
-|   description  |   string       |      | "This is a routing file from openrouteservice" |
+|   description  |   string       |      | `"This is a routing file from openrouteservice"` |
 |   name  |   string       |      | `"openrouteservice"` |
 |   sources  |   list       |  the osm file to be used, formats supported are `.osm`, `.osm.gz`, `.osm.zip` and `.pbf`    | `["heidelberg.osm.gz"]` |
 |   init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | `2` |
@@ -55,7 +55,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 ##### ors.services.routing.profiles
 | key | type | description | example value |
 |-----|------|-------------|-------|      
-|   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking" or "wheelchair"      |    ["car", "bike-regular"]  |
+|   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking" or "wheelchair"      |    `["car", "bike-regular"]`  |
 |   default_params    |  object |  Set parameters that is applied to every profile by default     |    [default_params](#orsservicesroutingprofilesdefault_params)  |
 |   profile-XXX    |  object |  Settings that are applied to the specific profile. You may run multiple profiles at once.     |   [profile-XXX](#orsservicesroutingprofilesprofile-XXX)  |
 ---
@@ -63,15 +63,15 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 ##### ors.services.routing.profiles.default_params
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   encoder_flags_size    |  number |  The number of bytes used for FlagEncoders    |   8  |
-|   graphs_root_path    |  string |  The root path to a directory for storing graphs    |   "../graphs"  |
-|   elevation_provider    |  string | The name of an elevation provider. Possible values are multi, cgiar or srtm    |   "multi"  |
-|   elevation_cache_path    |  string | The path to a directory in which SRTM tiles will be stored    |   "elevation_cache"  |
+|   encoder_flags_size    |  number |  The number of bytes used for FlagEncoders    |   `8`  |
+|   graphs_root_path    |  string |  The root path to a directory for storing graphs    |   `"../graphs"`  |
+|   elevation_provider    |  string | The name of an elevation provider. Possible values are multi, cgiar or srtm    |   `"multi"`  |
+|   elevation_cache_path    |  string | The path to a directory in which SRTM tiles will be stored    |   `"elevation_cache"`  |
 |   elevation_cache_clear    |  boolean | keep elevation data once it has been downloaded    |   `false`  |
 |   instructions    |  boolean | Specifies whether way names will be stored during the import or not    |   `true`  |
 |   maximum_distance    |  number | The maximum allowed total distance of a route    |   `100000`  |
-|   maximum_segment_distance_<br>with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   50000  |
-|   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
+|   maximum_segment_distance_<br>with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   `50000`  |
+|   maximum_waypoints   |  number | The maximum number of way points in a request    |   `50`  |
 |   preparation    |  object |  ...    |    [preparation](#ors.services.routing.profiles.default_params.preparation)  |
 |   execution    |  object |  ...    |    [execution](#orsservicesroutingprofilesdefault_paramsexecution)  |
 
