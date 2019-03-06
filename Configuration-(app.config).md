@@ -208,7 +208,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   enabled    |  boolean |   Enables or disables the end-point (default: true)   |   true  |
+|   enabled    |  boolean |   Enables or disables the end-point (default: true)   |  `true`  |
 |   level_file    |  string | Can be either `DEBUG_LOGGING.json` or `PRODUCTION_LOGGING.json`  |   `"DEBUG_LOGGING.json"`  |
 |   location    |  string | Location of the logs  |   `"/var/log/ors"`  |
 |   stdout    |  boolean |   |   `true`  |
