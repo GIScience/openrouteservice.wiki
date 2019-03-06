@@ -6,16 +6,16 @@ This config file controls which geographic area is covered, which services are e
 ## app.config
 | key | type | description | example value |
 |-----|------|-------------|-------|
-|  ors   |  object | describes the top level element   |  [ors object](#ors)     |
+|  ors   |  object | describes the top level element   |  [ors](#ors)     |
 
 ---
 
 ## ors
 | key | type | description | example value |
 |-----|------|-------------|-------|
-| info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  [ors info](#ors.info)   |
-| logging  |  object |       |  [ors logging](#ors.logging)   |
-| services   |  object |            |   [ors services](#ors.services)    |  
+| info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  [info](#ors.info)   |
+| logging  |  object |       |  [logging](#ors.logging)   |
+| services   |  object |            |   [services](#ors.services)    |  
 
 ---
 
@@ -32,9 +32,9 @@ This config file controls which geographic area is covered, which services are e
 ### ors.services
 | key | type | description | example value |
 |-----|------|-------------|-------|
-|   ors.services.routing            |  object |            |    {...}    | 
-|   ors.services.isochrones            |  object |            |    {...}    | 
-|   ors.services.matrix            |  object |            |    {...}    | 
+|   ors.services.routing            |  object |            |    [routing](#ors.services.routing)    | 
+|   ors.services.isochrones            |  object |            |   [isochrones](#ors.services.isochrones)    | 
+|   ors.services.matrix            |  object |            |    [matrix](#ors.services.matrix)    | 
 
 ---
 
@@ -48,7 +48,7 @@ This config file controls which geographic area is covered, which services are e
 |   sources  |   list       |      | ["heidelberg.osm.gz"] |
 |   init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | 2 |
 |   attribution  |    string     |     | "openrouteservice.org, OpenStreetMap contributors" |
-|   profiles  |    object     |     | {...} |
+|   profiles  |    object     |     | [profiles](#ors.services.routing.profiles) |
 
 ---
 
@@ -56,8 +56,8 @@ This config file controls which geographic area is covered, which services are e
 | key | type | description | example value |
 |-----|------|-------------|-------|      
 |   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
-|   default_params    |  object |  Set parameters that is applied to every profile by default     |    {...}  |
-|   profile-XXX    |  object |  Set parameters that is applied to the specific profile     |    {...}  |
+|   default_params    |  object |  Set parameters that is applied to every profile by default     |    [default_params](#ors.services.routing.profiles.default_params)  |
+|   profile-XXX    |  object |  Set parameters that is applied to the specific profile     |   [profile-XXX](#ors.services.routing.profiles.profile-XXX)  |
 ---
 
 ##### ors.services.routing.profiles.default_params
@@ -72,8 +72,8 @@ This config file controls which geographic area is covered, which services are e
 |   maximum_distance    |  number | The maximum allowed total distance of a route    |   100000  |
 |   maximum_segment_distance_with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   50000  |
 |   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
-|   preparation    |  object |  ...    |    {...}  |
-|   execution    |  object |  ...    |    {...}  |
+|   preparation    |  object |  ...    |    [preparation](#ors.services.routing.profiles.default_params.preparation)  |
+|   execution    |  object |  ...    |    [execution](#ors.services.routing.profiles.default_params.execution)  |
 
 ---
 
@@ -82,13 +82,13 @@ This config file controls which geographic area is covered, which services are e
 |-----|------|-------------|-------| 
 |   min_network_size    |  number |      |   200  |
 |   min_one_way_network_size    |  number |      |   200  |
-|   methods    |  object |      |   {...}  |     
+|   methods    |  object |      |   [methods](#ors.services.routing.profiles.default_params.preparation.methods)  |     
               
 ##### ors.services.routing.profiles.default_params.preparation.methods
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   ch    |  object |      |   {...}  |
-|   lm    |  object |      |   {...} |
+|   ch    |  object |      |   [ch](#ors.services.routing.profiles.default_params.preparation.methods.ch)  |
+|   lm    |  object |      |   [lm](#ors.services.routing.profiles.default_params.preparation.methods.lm) |
 
 ##### ors.services.routing.profiles.default_params.preparation.methods.ch
 
@@ -113,14 +113,14 @@ This config file controls which geographic area is covered, which services are e
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   methods    |  object |      |   {...}  |
+|   methods    |  object |      |   [methods](#ors.services.routing.profiles.default_params.execution.methods)  |
 
 ##### ors.services.routing.profiles.default_params.execution.methods
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   ch    |  object |      |   {...}  |
-|   lm    |  object |      |   {...}  |
+|   ch    |  object |      |   [ch](#ors.services.routing.profiles.default_params.execution.methods.ch)  |
+|   lm    |  object |      |   [lm](#ors.services.routing.profiles.default_params.execution.methods.lm)  |
 
 ##### ors.services.routing.profiles.default_params.execution.methods.ch
 
@@ -141,7 +141,7 @@ This config file controls which geographic area is covered, which services are e
    
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   parameters    |  object |      |   {..}  |
+|   parameters    |  object |      |   [parameters](#ors.services.routing.profiles.profile-XXX.parameters)  |
 
 ##### ors.services.routing.profiles.profile-XXX.parameters
    
@@ -150,7 +150,7 @@ This config file controls which geographic area is covered, which services are e
 |   encoder_options    |  string |      |   "turn_costs=true|block_fords=false"  |
 |   elevation    |  boolean |      |   true  |
 |   maximum_distance | number |      | 100000 |
-|   ext_storages    |  object |      |   {..}  |
+|   ext_storages    |  object |      |   [external storages](#ors.services.routing.profiles.profile-XXX.parameters.ext_storages)  |
 
 ##### ors.services.routing.profiles.profile-XXX.parameters.ext_storages
    
