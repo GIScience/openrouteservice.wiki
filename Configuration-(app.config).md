@@ -6,7 +6,7 @@ This config file controls which geographic area is covered, which services are e
 ## app.config
 | key | type | description | example value |
 |-----|------|-------------|-------|
-|  ors   |  object | describes the top level element         |   {...}     |
+|  ors   |  object | describes the top level element   |  [ors object](#ors)     |
 
 ---
 
