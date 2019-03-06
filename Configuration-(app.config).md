@@ -38,16 +38,18 @@ This config file controls which geographic area is covered, which services are e
 |-----|------|-------------|-------|      
 |   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
 |   default_params    |  object |  Set parameters that is applied to every profile by default.     |    {...}  |
-|   default_params.encoder_flags_size    |  number |  The number of bytes used for FlagEncoders    |   8  |
-|   default_params.graphs_root_path    |  string |  The root path to a directory for storing graphs    |   "../graphs"  |
-|   default_params.elevation_provider    |  string | The name of an elevation provider. Possible values are multi, cgiar or srtm    |   "multi"  |
-|   default_params.elevation_cache_path    |  string | The path to a directory in which SRTM tiles will be stored    |   "elevation_cache"  |
-|   default_params.elevation_cache_clear    |  boolean | keep elevation data once it has been downloaded    |   false  |
-|   default_params.instructions    |  boolean | Specifies whether way names will be stored during the import or not    |   true  |
-|   default_params.maximum_distance    |  number | The maximum allowed total distance of a route    |   100000  |
-|   default_params<br>.maximum_segment_distance_with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   50000  |
-|   default_params<br>.maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
-|   default_params<br>.maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
+
+## ors.services.routing.profiles.default_params
+|   encoder_flags_size    |  number |  The number of bytes used for FlagEncoders    |   8  |
+|   graphs_root_path    |  string |  The root path to a directory for storing graphs    |   "../graphs"  |
+|   elevation_provider    |  string | The name of an elevation provider. Possible values are multi, cgiar or srtm    |   "multi"  |
+|   elevation_cache_path    |  string | The path to a directory in which SRTM tiles will be stored    |   "elevation_cache"  |
+|   elevation_cache_clear    |  boolean | keep elevation data once it has been downloaded    |   false  |
+|   instructions    |  boolean | Specifies whether way names will be stored during the import or not    |   true  |
+|   maximum_distance    |  number | The maximum allowed total distance of a route    |   100000  |
+|   maximum_segment_distance_with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   50000  |
+|   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
+|   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
 
 
 
