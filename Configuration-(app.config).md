@@ -35,10 +35,10 @@ This config file controls which geographic area is covered, which services are e
 ## Routing profile settings
 | key | type | description | example value |
 |-----|------|-------------|-------|      
-|   ors.services.routing.profiles    |  object |             |     {..}   |
-|   ors.services.routing.active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
-|   ors.services.routing.default_params    |  object |  Set parameters that is applied to every profile by default.     |    {...}  |
-|   ors.services.routing.default_params.encoder_flags_size    |  number |  The number of bytes used for FlagEncoders    |   8  |
+|   ors.services.routing.<br>profiles    |  object |             |     {..}   |
+|   ors.services.routing.<br>active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
+|   ors.services.routing.<br>default_params    |  object |  Set parameters that is applied to every profile by default.     |    {...}  |
+|   ors.services.routing.<br>default_params.encoder_flags_size    |  number |  The number of bytes used for FlagEncoders    |   8  |
 
 
          
