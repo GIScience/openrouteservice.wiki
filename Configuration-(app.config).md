@@ -13,9 +13,9 @@ This config file controls which geographic area is covered, which services are e
 ## ors
 | key | type | description | example value |
 |-----|------|-------------|-------|
-| info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  [info](#ors.info)   |
-| logging  |  object |       |  [logging](#ors.logging)   |
-| services   |  object |            |   [services](#ors.services)    |  
+| info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  [info](#orsinfo)   |
+| logging  |  object |       |  [logging](#orslogging)   |
+| services   |  object |            |   [services](#orsservices)    |  
 
 ---
 
@@ -32,9 +32,9 @@ This config file controls which geographic area is covered, which services are e
 ### ors.services
 | key | type | description | example value |
 |-----|------|-------------|-------|
-|   ors.services.routing            |  object |            |    [routing](#ors.services.routing)    | 
+|   ors.services.routing            |  object |            |    [routing](#orsservicesrouting)    | 
 |   ors.services.isochrones            |  object |            |   [isochrones](#ors.services.isochrones)    | 
-|   ors.services.matrix            |  object |            |    [matrix](#ors.services.matrix)    | 
+|   ors.services.matrix            |  object |            |    [matrix](#orsservicesmatrix)    | 
 
 ---
 
@@ -48,7 +48,7 @@ This config file controls which geographic area is covered, which services are e
 |   sources  |   list       |      | ["heidelberg.osm.gz"] |
 |   init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | 2 |
 |   attribution  |    string     |     | "openrouteservice.org, OpenStreetMap contributors" |
-|   profiles  |    object     |     | [profiles](#ors.services.routing.profiles) |
+|   profiles  |    object     |     | [profiles](#orsservicesroutingprofiles) |
 
 ---
 
@@ -56,7 +56,7 @@ This config file controls which geographic area is covered, which services are e
 | key | type | description | example value |
 |-----|------|-------------|-------|      
 |   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
-|   default_params    |  object |  Set parameters that is applied to every profile by default     |    [default_params](#ors.services.routing.profiles.default_params)  |
+|   default_params    |  object |  Set parameters that is applied to every profile by default     |    [default_params](#orsservicesroutingprofilesdefault_params)  |
 |   profile-XXX    |  object |  Set parameters that is applied to the specific profile     |   [profile-XXX](#ors.services.routing.profiles.profile-XXX)  |
 ---
 
