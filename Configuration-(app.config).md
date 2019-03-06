@@ -11,7 +11,8 @@ This config file controls which geographic area is covered, which services are e
 |  ors.info  | yes | object | the topmost element to provide basic information about the service for signing and information purposes           |  base_url: "https://openrouteservice.org/",<br>support_mail:"support@openrouteservice.org",<br>author_tag: "openrouteservice",<br>content_licence: "LGPL 3.0"      |
 |   ors.services | yes | object |        |         |
 |   ors.services.routing  |  yes | object |         |         |
-|   ors.services.enable  |  yes |  boolean       | true, false       |
+|   ors.services.routing.enabled  |  yes |  boolean       |       | true (false) |
+|   ors.services.routing.enabled  |  yes |  boolean       |       | true (false) |
 
 # Enables or disables (true/false) the end-point. Default value is true.
         enabled: true,
