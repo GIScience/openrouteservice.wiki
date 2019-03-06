@@ -53,15 +53,16 @@ This config file controls which geographic area is covered, which services are e
 |   maximum_segment_distance_with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   50000  |
 |   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
 |   preparation    |  object |  ...    |    {...}  |
+|   execution    |  object |  ...    |    {...}  |
 
-###### ors.services.routing.profiles.default_params.preparation
+##### ors.services.routing.profiles.default_params.preparation
 | key | type | description | example value |
 |-----|------|-------------|-------| 
 |   min_network_size    |  number |      |   200  |
 |   min_one_way_network_size    |  number |      |   200  |
 |   methods    |  object |      |   {...}  |     
               
-####### ors.services.routing.profiles.default_params.preparation.methods
+##### ors.services.routing.profiles.default_params.preparation.methods
 | key | type | description | example value |
 |-----|------|-------------|-------| 
 |   min_network_size    |  number |      |   200  |
@@ -76,7 +77,7 @@ This config file controls which geographic area is covered, which services are e
 |   threads    |  number |      |   1  |
 |   weightings  |  string |      |  "fastest" |
 
-####### ors.services.routing.profiles.default_params.preparation.methods.lm
+##### ors.services.routing.profiles.default_params.preparation.methods.lm
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
@@ -85,42 +86,29 @@ This config file controls which geographic area is covered, which services are e
 |   weightings  |  string |      |  "fastest|shortest" |
 |   landmarks  |  number |      |  16 |
 
-###### ors.services.routing.profiles.default_params.execution
+##### ors.services.routing.profiles.default_params.execution
+
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   min_network_size    |  number |      |   200  |
-|   min_one_way_network_size    |  number |      |   200  |
 |   methods    |  object |      |   {...}  |
 
-      preparation: {
-                min_network_size: 200,
-                min_one_way_network_size: 200,
+##### ors.services.routing.profiles.default_params.execution.ch
 
-                methods: {
-                 
-                  lm: {
-                    enabled: true,
-                    threads: 1,
-                    weightings: "fastest|shortest",
-                    landmarks: 16
-                  }
-                }
-              }
-              execution: {
-                methods: {
-                  # Contraction hierachies
-                  ch: {
-                    disabling_allowed: true
-                  },
-                  # Landmarks
-                  lm: {
-                    disabling_allowed: true,
-                    active_landmarks: 8
-                  }
-                }
-              }  
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   disabling_allowed    |  boolean |      |   true  |
 
 
+##### ors.services.routing.profiles.default_params.execution.lm
+
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   disabling_allowed    |  boolean |      |   true  |
+|   active_landmarks    |  number |      |   8  |
+
+
+      
+             
           
 
 
