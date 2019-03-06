@@ -6,15 +6,10 @@ This config file controls which geographic area is covered, which services are e
 # Settings
 | key | type | description | example value |
 |-----|------|-------------|-------|
-|  ors   |  object | describes the top level element         |   {..}     |
-|  ors.info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  {..}   |
-|  ors.logging  |  object |       |  {..}   |
-|   ors.services            |  object |            |    {..}    |  
-|   ors.services.routing            |  object |            |    {..}    | 
-|   ors.services.routing            |  object |            |    {..}    |   
-|   ors.services.routing.profiles |  object |            |    {..}    |  
-|   ors.services.isochrones            |  object |            |    {..}    | 
-|   ors.services.matrix            |  object |            |    {..}    | 
+|  ors   |  object | describes the top level element         |   {...}     |
+|  ors.info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  {...}   |
+|  ors.logging  |  object |       |  {...}   |
+|  ors.services   |  object |            |    {...}    |  
 
 ---
 
@@ -28,6 +23,15 @@ This config file controls which geographic area is covered, which services are e
 
 ---
 
+# ors.services
+| key | type | description | example value |
+|-----|------|-------------|-------|
+|   ors.services.routing            |  object |            |    {...}    | 
+|   ors.services.isochrones            |  object |            |    {...}    | 
+|   ors.services.matrix            |  object |            |    {...}    | 
+
+---
+
 ### ors.services.routing
 | key | type | description | example value |
 |-----|------|-------------|-------|      
@@ -38,6 +42,7 @@ This config file controls which geographic area is covered, which services are e
 |   sources  |   list       |      | ["heidelberg.osm.gz"] |
 |   init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | 2 |
 |   attribution  |    string     |     | "openrouteservice.org, OpenStreetMap contributors" |
+|   profiles  |    object     |     | {...} |
 
 ---
 
