@@ -8,7 +8,6 @@ This config file controls which geographic area is covered, which services are e
 | key | type | description | value |
 |-----|------|-------------|-------|
 |  ors   |  object | describes the top level element         |        |
-|  ors.info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  base_url: "https://openrouteservice.org/",<br>support_mail:"support@openrouteservice.org",<br>author_tag: "openrouteservice",<br>content_licence: "LGPL 3.0"      |
 |  ors.info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |     |
 |  ors.info.base_url  |  string |            |  https://openrouteservice.org   |
 |  ors.info.support_mail  |  string |         |  support@openrouteservice.org     |
