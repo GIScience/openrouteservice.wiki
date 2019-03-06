@@ -12,6 +12,7 @@ This config file controls which geographic area is covered, which services are e
 |   ors.services.routing            |  object |            |    {..}    | 
 |   ors.services.routing            |  object |            |    {..}    |   
 |   ors.services.routing.profiles |  object |            |    {..}    |  
+
 ## ors.info
 | key | type | description | example value |
 |-----|------|-------------|-------|
@@ -21,7 +22,7 @@ This config file controls which geographic area is covered, which services are e
 |  content_licence  |  string |           |  "LGPL 3.0"     |
 
 
-## ors.services.routing
+### ors.services.routing
 | key | type | description | example value |
 |-----|------|-------------|-------|      
 |   enabled  |   boolean       |   Enables or disables (true/false) the end-point. Default value is true.    | true |
@@ -33,13 +34,13 @@ This config file controls which geographic area is covered, which services are e
 |   attribution  |    string     |     | "openrouteservice.org, OpenStreetMap contributors" |
 
 
-## ors.services.routing.profiles
+#### ors.services.routing.profiles
 | key | type | description | example value |
 |-----|------|-------------|-------|      
 |   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
 |   default_params    |  object |  Set parameters that is applied to every profile by default.     |    {...}  |
 
-## ors.services.routing.profiles.default_params
+##### ors.services.routing.profiles.default_params
 | key | type | description | example value |
 |-----|------|-------------|-------| 
 |   encoder_flags_size    |  number |  The number of bytes used for FlagEncoders    |   8  |
@@ -53,41 +54,71 @@ This config file controls which geographic area is covered, which services are e
 |   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
 |   preparation    |  object |  ...    |    {...}  |
 
-## ors.services.routing.profiles.default_params.preparation
+###### ors.services.routing.profiles.default_params.preparation
 | key | type | description | example value |
 |-----|------|-------------|-------| 
 |   min_network_size    |  number |      |   200  |
 |   min_one_way_network_size    |  number |      |   200  |
 |   methods    |  object |      |   {...}  |     
               
-## ors.services.routing.profiles.default_params.preparation.methods
+####### ors.services.routing.profiles.default_params.preparation.methods
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   lm    |  number |      |   200  |
+|   min_network_size    |  number |      |   200  |
 |   min_one_way_network_size    |  number |      |   200  |
-|   methods    |  object |      |   ```{
-                # Landmarks
-                lm: {
-                  # Enables or disables landmarks features.
-                  enabled: true,
-                  # The number of threads used to compute landmarks.
-                  threads: 1,
-                  # A pipe (|) separated list of weightings used for Landmarks.
-                  weightings: "fastest|shortest",
-                  # The number of landmarks.
-                  landmarks: 16
+|   methods                    |  object |      |   {..} |
+
+####### ors.services.routing.profiles.default_params.preparation.methods.ch
+
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   enabled    |  boolean |      |   true  |
+|   threads    |  number |      |   1  |
+|   weightings  |  string |      |  "fastest" |
+
+####### ors.services.routing.profiles.default_params.preparation.methods.lm
+
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   enabled    |  boolean |      |   true  |
+|   threads    |  number |      |   1  |
+|   weightings  |  string |      |  "fastest|shortest" |
+|   landmarks  |  number |      |  16 |
+
+###### ors.services.routing.profiles.default_params.execution
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   min_network_size    |  number |      |   200  |
+|   min_one_way_network_size    |  number |      |   200  |
+|   methods    |  object |      |   {...}  |
+
+      preparation: {
+                min_network_size: 200,
+                min_one_way_network_size: 200,
+
+                methods: {
+                 
+                  lm: {
+                    enabled: true,
+                    threads: 1,
+                    weightings: "fastest|shortest",
+                    landmarks: 16
+                  }
                 }
               }
-            }
-            # The parameters for the execution stage.
-            execution: {
-              methods: {
-                lm: {
-                  disabling_allowed: true,
-                  active_landmarks: 8
+              execution: {
+                methods: {
+                  # Contraction hierachies
+                  ch: {
+                    disabling_allowed: true
+                  },
+                  # Landmarks
+                  lm: {
+                    disabling_allowed: true,
+                    active_landmarks: 8
+                  }
                 }
-              }
-            }```  |    
+              }  
 
 
           
