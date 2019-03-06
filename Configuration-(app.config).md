@@ -40,6 +40,8 @@ This config file controls which geographic area is covered, which services are e
 |   default_params    |  object |  Set parameters that is applied to every profile by default.     |    {...}  |
 
 ## ors.services.routing.profiles.default_params
+| key | type | description | example value |
+|-----|------|-------------|-------| 
 |   encoder_flags_size    |  number |  The number of bytes used for FlagEncoders    |   8  |
 |   graphs_root_path    |  string |  The root path to a directory for storing graphs    |   "../graphs"  |
 |   elevation_provider    |  string | The name of an elevation provider. Possible values are multi, cgiar or srtm    |   "multi"  |
