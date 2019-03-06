@@ -67,9 +67,9 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   graphs_root_path    |  string |  The root path to a directory for storing graphs    |   "../graphs"  |
 |   elevation_provider    |  string | The name of an elevation provider. Possible values are multi, cgiar or srtm    |   "multi"  |
 |   elevation_cache_path    |  string | The path to a directory in which SRTM tiles will be stored    |   "elevation_cache"  |
-|   elevation_cache_clear    |  boolean | keep elevation data once it has been downloaded    |   false  |
-|   instructions    |  boolean | Specifies whether way names will be stored during the import or not    |   true  |
-|   maximum_distance    |  number | The maximum allowed total distance of a route    |   100000  |
+|   elevation_cache_clear    |  boolean | keep elevation data once it has been downloaded    |   `false`  |
+|   instructions    |  boolean | Specifies whether way names will be stored during the import or not    |   `true`  |
+|   maximum_distance    |  number | The maximum allowed total distance of a route    |   `100000`  |
 |   maximum_segment_distance_<br>with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   50000  |
 |   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
 |   preparation    |  object |  ...    |    [preparation](#ors.services.routing.profiles.default_params.preparation)  |
@@ -80,8 +80,8 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 ##### ors.services.routing.profiles.default_params.preparation
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   min_network_size    |  number |      |   200  |
-|   min_one_way_network_size    |  number |      |   200  |
+|   min_network_size    |  number |      |   `200`  |
+|   min_one_way_network_size    |  number |      |   `200`  |
 |   methods    |  object |      |   [methods](#orsservicesroutingprofilesdefault_paramspreparationmethods)  |     
               
 ##### ors.services.routing.profiles.default_params.preparation.methods
@@ -94,18 +94,18 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   enabled    |  boolean |      |   true  |
-|   threads    |  number |      |   1  |
-|   weightings  |  string |      |  "fastest" |
+|   enabled    |  boolean |      |   `true`  |
+|   threads    |  number |      |   `1`  |
+|   weightings  |  string |      |  `"fastest"` |
 
 ##### ors.services.routing.profiles.default_params.preparation.methods.lm
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   enabled    |  boolean |      |   true  |
-|   threads    |  number |      |   1  |
-|   weightings  |  string |      |  "fastest|shortest" |
-|   landmarks  |  number |      |  16 |
+|   enabled    |  boolean |      |   `true`  |
+|   threads    |  number |      |   `1`  |
+|   weightings  |  string |      | `"fastest|shortest"` |
+|   landmarks  |  number |      |  `16` |
 
 ---
 
@@ -126,14 +126,14 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   disabling_allowed    |  boolean |      |   true  |
+|   disabling_allowed    |  boolean |      |   `true`  |
 
 ##### ors.services.routing.profiles.default_params.execution.methods.lm
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   disabling_allowed    |  boolean |      |   true  |
-|   active_landmarks    |  number |      |   8  |
+|   disabling_allowed    |  boolean |      |   `true`  |
+|   active_landmarks    |  number |      |   `8`  |
 
 ---
 
@@ -147,31 +147,31 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
    
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   encoder_options    |  string |      |   "turn_costs=true|block_fords=false"  |
-|   elevation    |  boolean | This will enable the elevation information in the response   |   true  |
-|   maximum_distance | number |  Maximum distance a route can have in meters    | 100000 |
+|   encoder_options    |  string |      |   `"turn_costs=true|block_fords=false"`  |
+|   elevation    |  boolean | This will enable the elevation information in the response   |   `true`  |
+|   maximum_distance | number |  Maximum distance a route can have in meters    | `100000` |
 |   ext_storages    |  object |  Controls which external storages are enabled    |   [external storages](#ors.services.routing.profiles.profile-XXX.parameters.ext_storages)  |
 
 ##### ors.services.routing.profiles.profile-XXX.parameters.ext_storages
    
-| key | type | description | value |
+| key | type | description | example value |
 |-----|------|-------------|-------| 
-|   WayCategory    |  object | Returns the way category in the route response, Compatible for any profile type    |   {}  |
-|   WaySurfaceType    |  object |  Returns the way surface in the route response, Compatible for any profile type    |   {}  |
-|   HillIndex    |  object |  Returns the ascent/descent in the route response, Compatible for any profile type    |   {}  |
-|   TrailDifficulty    |  object | Returns the trail difficulty in the route response, Compatible for profile-hiking     |   {}  |
+|   WayCategory    |  object | Returns the way category in the route response, Compatible for any profile type    |   `{}`  |
+|   WaySurfaceType    |  object |  Returns the way surface in the route response, Compatible for any profile type    |   `{}`  |
+|   HillIndex    |  object |  Returns the ascent/descent in the route response, Compatible for any profile type    |   `{}`  |
+|   TrailDifficulty    |  object | Returns the trail difficulty in the route response, Compatible for profile-hiking     |   `{}`  |
 |   RoadAccessRestrictions    |  object | RoadAccessRestrictions are where roads are restricted to certain vehicles to certain circumstances, e.g. access=destination. The use_for_warnings parameter tells the ors that this storage can be used for generating warning messages in the route response. For RoadAccessRestrictions, this means that whenever a route goes over a way which has some restrictions, a warning message will be delivered with the response and the roadaccessrestrictions extra info automatically added.     |   `{ use_for_warnings: true }`  |
 |   Wheelchair    |  object | Compatible for wheelchair     |   `{ KerbsOnCrossings: "true" }`  |
-|   OsmId    |  object |  Returns the OsmId of the way, Compatible for wheelchair    |   {}  |
+|   OsmId    |  object |  Returns the OsmId of the way, Compatible for wheelchair    |   `{}`  |
 |   Borders    |  object |  Borders allows the restriction of routes to not cross country borders, compatible for any profile type     |   [Borders](#orsservicesroutingprofilesprofile-XXXparametersext_storagesBorders)  |    
 
 ##### ors.services.routing.profiles.profile-XXX.parameters.ext_storages.Borders
 
-| key | type | description | value |
+| key | type | description | example value |
 |-----|------|-------------|-------| 
-|   boundaries    |  string | The path to a file containing geojson data representing the borders of countries    |   'borders.geojson.tar.gz'  |
-|   ids    |  string | Path to a csv file containing a unique id for each country, its local name and its english name    |   'ids.csv'  |
-|   openborders    |  string | Path to a csv file contianing pairs of countries where the borders are open (i.e. Schengen borders)    |   'openborders.csv'  |
+|   boundaries    |  string | The path to a file containing geojson data representing the borders of countries    |   `'borders.geojson.tar.gz'`  |
+|   ids    |  string | Path to a csv file containing a unique id for each country, its local name and its english name    |   `'ids.csv'`  |
+|   openborders    |  string | Path to a csv file contianing pairs of countries where the borders are open (i.e. Schengen borders)    |   `'openborders.csv'`  |
 
 
          
@@ -179,38 +179,38 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
        
 #### ors.services.isochrones
 
-| key | type | description | value |
+| key | type | description | example value |
 |-----|------|-------------|-------| 
-|   enabled    |  boolean |   Enables or disables (true/false) the end-point (default: true)   |   true  |
-|   maximum_range_distance    |  list |  Possible values for maximum_range_distance and maximum_range_time are an integer or a list of values specifically defined for each profile    | [{profiles: "any", value: 50000}, {profiles: "driving-car, driving-hgv", value: 100000}]   |
-|   maximum_range_time    |  list |      |  [{profiles: "any", value: 18000},{profiles: "driving-car, driving-hgv", value: 3600}]   |
-|   maximum_intervals    |  number |  Maximum number of intervals/isochrones computed for each location    |   10 |
-|   maximum_locations    |  number |  Maximum number of locations in one request    |  2  |
-|   allow_compute_area    |  number |  Speficies whether area computation is allowed     | true   |
+|   enabled    |  boolean |   Enables or disables (true/false) the end-point (default: true)   |   `true`  |
+|   maximum_range_distance    |  list |  Possible values for maximum_range_distance and maximum_range_time are an integer or a list of values specifically defined for each profile    | `[{profiles: "any", value: 50000}, {profiles: "driving-car, driving-hgv", value: 100000}]`   |
+|   maximum_range_time    |  list |      |  `[{profiles: "any", value: 18000},{profiles: "driving-car, driving-hgv", value: 3600}]`   |
+|   maximum_intervals    |  number |  Maximum number of intervals/isochrones computed for each location    |   `10` |
+|   maximum_locations    |  number |  Maximum number of locations in one request    |  `2`  |
+|   allow_compute_area    |  number |  Speficies whether area computation is allowed     | `true`  |
 
 ---
 
 #### ors.services.matrix
 
-| key | type | description | value |
+| key | type | description | example value |
 |-----|------|-------------|-------| 
-|   enabled    |  boolean |   Enables or disables (true/false) the end-point (default: true)   |   true  |
-|   maximum_locations    |  number |   Maximum dimension of the result matrix. In other words, the maximum possible length of a row or a column in the matrix   |   100  |
-|   maximum_locations_flexible    |  number |   Maximum dimension of the result matrix when using custom profiles that do not support contraction hierarchies  |   25  |
-|   maximum_search_radius    |  number |   Maximum allowed distance between the requested coordinate and a point on the nearest road. The value is measured in meters  |   5000  |
-|   maximum_visited_nodes    |  number |   Maximum allowed number of visited nodes in shortest path computation. This threshold is applied only for Dijkstra algorithm  |   100000  |
-|   allow_resolve_locations    |  number |   Specifies whether the name of a nearest street to the location can be resolved or not. Default value is true  |   true  |
-|   attribution    |  string |   Specifies whether the name of a nearest street to the location can be resolved or not. Default value is true  |   "openrouteservice.org, OpenStreetMap contributors"  |
+|   enabled    |  boolean |   Enables or disables (true/false) the end-point (default: true)   |   `true`  |
+|   maximum_locations    |  number |   Maximum dimension of the result matrix. In other words, the maximum possible length of a row or a column in the matrix   |   `100`  |
+|   maximum_locations_flexible    |  number |   Maximum dimension of the result matrix when using custom profiles that do not support contraction hierarchies  |   `25`  |
+|   maximum_search_radius    |  number |   Maximum allowed distance between the requested coordinate and a point on the nearest road. The value is measured in meters  |   `5000`  |
+|   maximum_visited_nodes    |  number |   Maximum allowed number of visited nodes in shortest path computation. This threshold is applied only for Dijkstra algorithm  |   `100000`  |
+|   allow_resolve_locations    |  number |   Specifies whether the name of a nearest street to the location can be resolved or not. Default value is true  |   `true`  |
+|   attribution    |  string |   Specifies whether the name of a nearest street to the location can be resolved or not. Default value is true  |   `"openrouteservice.org, OpenStreetMap contributors"`  |
         
 ---
 
 #### ors.services.logging
 
-| key | type | description | value |
+| key | type | description | example value |
 |-----|------|-------------|-------| 
 |   enabled    |  boolean |   Enables or disables the end-point (default: true)   |   true  |
-|   level_file    |  string | Can be either `DEBUG_LOGGING.json` or `PRODUCTION_LOGGING.json`  |   "DEBUG_LOGGING.json"  |
-|   location    |  string | Location of the logs  |   "/var/log/ors"  |
-|   stdout    |  boolean |   |   true  |
+|   level_file    |  string | Can be either `DEBUG_LOGGING.json` or `PRODUCTION_LOGGING.json`  |   `"DEBUG_LOGGING.json"`  |
+|   location    |  string | Location of the logs  |   `"/var/log/ors"`  |
+|   stdout    |  boolean |   |   `true`  |
 
 ---
