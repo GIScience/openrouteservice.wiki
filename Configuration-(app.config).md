@@ -13,6 +13,8 @@ This config file controls which geographic area is covered, which services are e
 |   ors.services.routing            |  object |            |    {..}    |   
 |   ors.services.routing.profiles |  object |            |    {..}    |  
 
+---
+
 ## ors.info
 | key | type | description | example value |
 |-----|------|-------------|-------|
@@ -21,6 +23,7 @@ This config file controls which geographic area is covered, which services are e
 |  author_tag  |  string |           |  "openrouteservice"    |
 |  content_licence  |  string |           |  "LGPL 3.0"     |
 
+---
 
 ### ors.services.routing
 | key | type | description | example value |
@@ -33,12 +36,15 @@ This config file controls which geographic area is covered, which services are e
 |   init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | 2 |
 |   attribution  |    string     |     | "openrouteservice.org, OpenStreetMap contributors" |
 
+---
 
 #### ors.services.routing.profiles
 | key | type | description | example value |
 |-----|------|-------------|-------|      
 |   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
 |   default_params    |  object |  Set parameters that is applied to every profile by default.     |    {...}  |
+
+---
 
 ##### ors.services.routing.profiles.default_params
 | key | type | description | example value |
@@ -54,6 +60,8 @@ This config file controls which geographic area is covered, which services are e
 |   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
 |   preparation    |  object |  ...    |    {...}  |
 |   execution    |  object |  ...    |    {...}  |
+
+---
 
 ##### ors.services.routing.profiles.default_params.preparation
 | key | type | description | example value |
@@ -86,6 +94,8 @@ This config file controls which geographic area is covered, which services are e
 |   weightings  |  string |      |  "fastest|shortest" |
 |   landmarks  |  number |      |  16 |
 
+---
+
 ##### ors.services.routing.profiles.default_params.execution
 
 | key | type | description | example value |
@@ -98,8 +108,6 @@ This config file controls which geographic area is covered, which services are e
 |-----|------|-------------|-------| 
 |   disabling_allowed    |  boolean |      |   true  |
 
----
-
 ##### ors.services.routing.profiles.default_params.execution.lm
 
 | key | type | description | example value |
@@ -107,6 +115,7 @@ This config file controls which geographic area is covered, which services are e
 |   disabling_allowed    |  boolean |      |   true  |
 |   active_landmarks    |  number |      |   8  |
 
+---
 
       
              
