@@ -14,8 +14,8 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 | key | type | description | example value |
 |-----|------|-------------|-------|
 | info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  [info](#orsinfo)   |
-| logging  |  object |       |  [logging](#orslogging)   |
-| services   |  object |            |   [services](#orsservices)    |  
+| logging  |  object | the logging properties      |  [logging](#orslogging)   |
+| services   |  object |   an object comprising the services       |   [services](#orsservices)    |  
 
 ---
 
@@ -32,9 +32,9 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 ### ors.services
 | key | type | description | example value |
 |-----|------|-------------|-------|
-|   ors.services.routing            |  object |            |    [routing](#orsservicesrouting)    | 
-|   ors.services.isochrones            |  object |            |   [isochrones](#orsservicesisochrones)    | 
-|   ors.services.matrix            |  object |            |    [matrix](#orsservicesmatrix)    | 
+|   ors.services.routing            |  object |   settings for routing and its profiles          |    [routing](#orsservicesrouting)    | 
+|   ors.services.isochrones            |  object |   settings for isochrones restrictions         |   [isochrones](#orsservicesisochrones)    | 
+|   ors.services.matrix            |  object |  settings for matrix restrictions          |    [matrix](#orsservicesmatrix)    | 
 
 ---
 
@@ -45,7 +45,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   mode  |   string       |   Can be either "normal" or "preparation". If "preparation" then graphs will be built and the service will be shut down afterwards.    | "normal"  |
 |   description  |   string       |      | "This is a routing file from openrouteservice" |
 |   name  |   string       |      | "openrouteservice routing" |
-|   sources  |   list       |      | ["heidelberg.osm.gz"] |
+|   sources  |   list       |  the osm file to be used, formats supported are `.osm`, `.osm.gz`, `.osm.zip` and `.pbf`    | ["heidelberg.osm.gz"] |
 |   init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | 2 |
 |   attribution  |    string     |     | "openrouteservice.org, OpenStreetMap contributors" |
 |   profiles  |    object     |     | [profiles](#orsservicesroutingprofiles) |
@@ -55,9 +55,9 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 ##### ors.services.routing.profiles
 | key | type | description | example value |
 |-----|------|-------------|-------|      
-|   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
+|   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking" or "wheelchair"      |    ["car", "bike-regular"]  |
 |   default_params    |  object |  Set parameters that is applied to every profile by default     |    [default_params](#orsservicesroutingprofilesdefault_params)  |
-|   profile-XXX    |  object |  Set parameters that is applied to the specific profile     |   [profile-XXX](#orsservicesroutingprofilesprofile-XXX)  |
+|   profile-XXX    |  object |  Settings that are applied to the specific profile. You may run multiple profiles at once.     |   [profile-XXX](#orsservicesroutingprofilesprofile-XXX)  |
 ---
 
 ##### ors.services.routing.profiles.default_params
@@ -87,8 +87,8 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 ##### ors.services.routing.profiles.default_params.preparation.methods
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   ch    |  object |      |   [ch](#orsservicesroutingprofilesdefault_paramspreparationmethodsch)  |
-|   lm    |  object |      |   [lm](#orsservicesroutingprofilesdefault_paramspreparationmethodslm) |
+|   ch    |  object |  Settings for preprocessing contraction hierarchies    |   [ch](#orsservicesroutingprofilesdefault_paramspreparationmethodsch)  |
+|   lm    |  object |  Settings for preprocessing landmarks    |   [lm](#orsservicesroutingprofilesdefault_paramspreparationmethodslm) |
 
 ##### ors.services.routing.profiles.default_params.preparation.methods.ch
 
@@ -119,8 +119,8 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   ch    |  object |      |   [ch](#orsservicesroutingprofilesdefault_paramsexecutionmethodsch)  |
-|   lm    |  object |      |   [lm](#orsservicesroutingprofilesdefault_paramsexecutionmethodslm)  |
+|   ch    |  object |  Settings for using contraction hierarchies in routing   |   [ch](#orsservicesroutingprofilesdefault_paramsexecutionmethodsch)  |
+|   lm    |  object |  Settings for using landmarks in routing   |   [lm](#orsservicesroutingprofilesdefault_paramsexecutionmethodslm)  |
 
 ##### ors.services.routing.profiles.default_params.execution.methods.ch
 
@@ -141,27 +141,27 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
    
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   parameters    |  object |      |   [parameters](#orsservicesroutingprofilesprofile-XXXparameters)  |
+|   parameters    |  object |  the specific profile parameters of an profile    |   [parameters](#orsservicesroutingprofilesprofile-XXXparameters)  |
 
 ##### ors.services.routing.profiles.profile-XXX.parameters
    
 | key | type | description | example value |
 |-----|------|-------------|-------| 
 |   encoder_options    |  string |      |   "turn_costs=true|block_fords=false"  |
-|   elevation    |  boolean |      |   true  |
-|   maximum_distance | number |      | 100000 |
-|   ext_storages    |  object |      |   [external storages](#ors.services.routing.profiles.profile-XXX.parameters.ext_storages)  |
+|   elevation    |  boolean | This will enable the elevation information in the response   |   true  |
+|   maximum_distance | number |  Maximum distance a route can have in meters    | 100000 |
+|   ext_storages    |  object |  Controls which external storages are enabled    |   [external storages](#ors.services.routing.profiles.profile-XXX.parameters.ext_storages)  |
 
 ##### ors.services.routing.profiles.profile-XXX.parameters.ext_storages
    
 | key | type | description | value |
 |-----|------|-------------|-------| 
-|   WayCategory    |  object |      |   {}  |
-|   WaySurfaceType    |  object |      |   {}  |
-|   HillIndex    |  object |      |   {}  |
-|   TrailDifficulty    |  object |      |   {}  |
-|   Wheelchair    |  object |      |   { KerbsOnCrossings: "true" }  |
-|   OsmId    |  object |      |   {}  |
+|   WayCategory    |  object | Compatible for any profile type    |   {}  |
+|   WaySurfaceType    |  object |  Compatible for any profile type    |   {}  |
+|   HillIndex    |  object |  Compatible for any profile type    |   {}  |
+|   TrailDifficulty    |  object | Compatible for profile-hiking     |   {}  |
+|   Wheelchair    |  object | Compatible for wheelchair     |   { KerbsOnCrossings: "true" }  |
+|   OsmId    |  object |  Compatible for wheelchair    |   {}  |
              
 ---
        
@@ -196,9 +196,9 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 
 | key | type | description | value |
 |-----|------|-------------|-------| 
-|   enabled    |  boolean |   Enables or disables (true/false) the end-point (default: true)   |   true  |
-|   level_file    |  string |   |   "DEBUG_LOGGING.json"  |
-|   location    |  string |   |   "/var/log/ors"  |
+|   enabled    |  boolean |   Enables or disables the end-point (default: true)   |   true  |
+|   level_file    |  string | Can be either `DEBUG_LOGGING.json` or `PRODUCTION_LOGGING.json`  |   "DEBUG_LOGGING.json"  |
+|   location    |  string | Location of the logs  |   "/var/log/ors"  |
 |   stdout    |  boolean |   |   true  |
 
 ---
