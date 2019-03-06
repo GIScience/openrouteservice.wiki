@@ -73,9 +73,8 @@ This config file controls which geographic area is covered, which services are e
 ##### ors.services.routing.profiles.default_params.preparation.methods
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   min_network_size    |  number |      |   200  |
-|   min_one_way_network_size    |  number |      |   200  |
-|   methods                    |  object |      |   {..} |
+|   ch    |  object |      |   {...}  |
+|   lm    |  object |      |   {...} |
 
 ##### ors.services.routing.profiles.default_params.preparation.methods.ch
 
