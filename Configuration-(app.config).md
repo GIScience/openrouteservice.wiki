@@ -42,8 +42,8 @@ This config file controls which geographic area is covered, which services are e
 | key | type | description | example value |
 |-----|------|-------------|-------|      
 |   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
-|   default_params    |  object |  Set parameters that is applied to every profile by default.     |    {...}  |
-
+|   default_params    |  object |  Set parameters that is applied to every profile by default     |    {...}  |
+|   profile-XXX    |  object |  Set parameters that is applied to the specific profile     |    {...}  |
 ---
 
 ##### ors.services.routing.profiles.default_params
@@ -116,6 +116,8 @@ This config file controls which geographic area is covered, which services are e
 |   active_landmarks    |  number |      |   8  |
 
 ---
+
+##### ors.services.routing.profiles.profile-XXX
 
       
              
