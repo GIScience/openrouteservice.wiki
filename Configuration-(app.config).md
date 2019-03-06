@@ -55,7 +55,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 ##### ors.services.routing.profiles
 | key | type | description | example value |
 |-----|------|-------------|-------|      
-|   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking" or "wheelchair"      |    `["car", "bike-regular"]`  |
+|   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of `"car"`, `"hgv"`, `"bike-regular"`, `"bike-mountain"`, `"bike-road"`, `"bike-electric"`, `"walking"`, `"hiking"` or `"wheelchair"`      |    `["car", "bike-regular"]`  |
 |   default_params    |  object |  Set parameters that is applied to every profile by default     |    [default_params](#orsservicesroutingprofilesdefault_params)  |
 |   profile-XXX    |  object |  Settings that are applied to the specific profile. You may run multiple profiles at once.     |   [profile-XXX](#orsservicesroutingprofilesprofile-XXX)  |
 ---
