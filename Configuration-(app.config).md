@@ -3,14 +3,14 @@
 Configuration of setting up your own **openrouteservice** instance is made with a app.config file formatted as JSON.
 This config file controls which geographic area is covered, which services are enabled and for which routing profiles graphs will be built for.
 
-# app.config
+## app.config
 | key | type | description | example value |
 |-----|------|-------------|-------|
 |  ors   |  object | describes the top level element         |   {...}     |
 
 ---
 
-# ors
+## ors
 | key | type | description | example value |
 |-----|------|-------------|-------|
 | info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  {...}   |
@@ -19,7 +19,7 @@ This config file controls which geographic area is covered, which services are e
 
 ---
 
-## ors.info
+### ors.info
 | key | type | description | example value |
 |-----|------|-------------|-------|
 |  base_url  |  string |            |  "https://openrouteservice.org"   |
@@ -29,7 +29,7 @@ This config file controls which geographic area is covered, which services are e
 
 ---
 
-# ors.services
+### ors.services
 | key | type | description | example value |
 |-----|------|-------------|-------|
 |   ors.services.routing            |  object |            |    {...}    | 
@@ -38,7 +38,7 @@ This config file controls which geographic area is covered, which services are e
 
 ---
 
-### ors.services.routing
+#### ors.services.routing
 | key | type | description | example value |
 |-----|------|-------------|-------|      
 |   enabled  |   boolean       |   Enables or disables (true/false) the end-point. Default value is true.    | true |
@@ -52,7 +52,7 @@ This config file controls which geographic area is covered, which services are e
 
 ---
 
-#### ors.services.routing.profiles
+##### ors.services.routing.profiles
 | key | type | description | example value |
 |-----|------|-------------|-------|      
 |   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
@@ -165,16 +165,15 @@ This config file controls which geographic area is covered, which services are e
              
 ---
        
-### ors.services.isochrones
+#### ors.services.isochrones
 
 ---
 
-### ors.services.matrix
+#### ors.services.matrix
 
 ---
 
-
-### ors.services.logging
+#### ors.services.logging
 
 ---
 
