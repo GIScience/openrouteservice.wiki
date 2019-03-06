@@ -214,3 +214,5 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   stdout    |  boolean |   |   `true`  |
 
 ---
+
+compare with https://github.com/GIScience/openrouteservice/blob/1d2837a9d24cfad6840646069234f4f61c40bb57/openrouteservice/src/main/resources/app.config.sample
