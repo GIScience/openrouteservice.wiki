@@ -8,7 +8,7 @@ This config file controls which geographic area is covered, which services are e
 | key | description | example |
 |-----|-------------|---------|
 |  `ors`   |    describes the top level element         |       |
-|  `ors.info`   |             |  info: {<br>base_url: "https://go.openrouteservice.org/",<br>support_mail:"support@openrouteservice.org",<br>author_tag: "openrouteservice",<br>content_licence: "Apache License 2.0"<br>}       |
+|  `ors.info`   |             |  base_url: "https://openrouteservice.org/",<br>support_mail:"support@openrouteservice.org",<br>author_tag: "openrouteservice",<br>content_licence: "LGPL 3.0"      |
 |     |             |         |
 
 - ors
