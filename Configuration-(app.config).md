@@ -70,7 +70,7 @@ This config file controls which geographic area is covered, which services are e
 |   elevation_cache_clear    |  boolean | keep elevation data once it has been downloaded    |   false  |
 |   instructions    |  boolean | Specifies whether way names will be stored during the import or not    |   true  |
 |   maximum_distance    |  number | The maximum allowed total distance of a route    |   100000  |
-|   maximum_segment_distance_with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   50000  |
+|   maximum_segment_distance_<br>with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   50000  |
 |   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
 |   preparation    |  object |  ...    |    [preparation](#ors.services.routing.profiles.default_params.preparation)  |
 |   execution    |  object |  ...    |    [execution](#orsservicesroutingprofilesdefault_paramsexecution)  |
