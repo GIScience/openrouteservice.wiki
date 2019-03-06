@@ -5,14 +5,26 @@ This config file controls which geographic area is covered, which services are e
 
 # Settings
 
-| key | required | description | value |
-|-----|----------| ------------|---------|
-|  ors   | yes |  describes the top level element         |        |
-|  ors.info  | yes | adds information used for GPX route responses           |  base_url: "https://openrouteservice.org/",<br>support_mail:"support@openrouteservice.org",<br>author_tag: "openrouteservice",<br>content_licence: "LGPL 3.0"      |
-|   ors.services | yes |   holds the services information        |         |
-|   ors.services.routing  |  yes |          |         |
+| key | required | type | description | value |
+|-----|----------|------|-------------|-------|
+|  ors   | yes | object | describes the top level element         |        |
+|  ors.info  | yes | object | the topmost element to provide basic information about the service for signing and information purposes           |  base_url: "https://openrouteservice.org/",<br>support_mail:"support@openrouteservice.org",<br>author_tag: "openrouteservice",<br>content_licence: "LGPL 3.0"      |
+|   ors.services | yes | object |        |         |
+|   ors.services.routing  |  yes | object |         |         |
+|   ors.services.enable  |  yes |  boolean       | true, false       |
 
-
+# Enables or disables (true/false) the end-point. Default value is true.
+        enabled: true,
+        mode: "normal",
+        # routing_description and routing_name provide basic information to sign and name routing exports
+        routing_description: "This is a routing file from openrouteservice",
+        routing_name: "openrouteservice routing",
+        # The path to an OpenStreetMap data file.
+        sources: ["openrouteservice/src/main/files/heidelberg.osm.gz"],
+        # The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.
+        init_threads: 2,
+        attribution: "openrouteservice.org, OpenStreetMap contributors",
+        # Defines a set of routing profiles.
 
 
 https://github.com/GIScience/openrouteservice/blob/1d2837a9d24cfad6840646069234f4f61c40bb57/openrouteservice/src/main/resources/app.config.sample
