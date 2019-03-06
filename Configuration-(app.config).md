@@ -22,10 +22,10 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 ### ors.info
 | key | type | description | example value |
 |-----|------|-------------|-------|
-|  base_url  |  string |            |  "https://openrouteservice.org"   |
-|  support_mail  |  string |         |  "support@openrouteservice.org"     |
-|  author_tag  |  string |           |  "openrouteservice"    |
-|  content_licence  |  string |           |  "LGPL 3.0"     |
+|  base_url  |  string |            |  `"https://openrouteservice.org"`   |
+|  support_mail  |  string |         | `"support@openrouteservice.org"`     |
+|  author_tag  |  string |           |  `"openrouteservice"`    |
+|  content_licence  |  string |           |  `"LGPL 3.0"`     |
 
 ---
 
@@ -41,13 +41,13 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 #### ors.services.routing
 | key | type | description | example value |
 |-----|------|-------------|-------|      
-|   enabled  |   boolean       |   Enables or disables (true/false) the end-point. Default value is true.    | true |
-|   mode  |   string       |   Can be either "normal" or "preparation". If "preparation" then graphs will be built and the service will be shut down afterwards.    | "normal"  |
+|   enabled  |   boolean       |   Enables or disables (true/false) the end-point. Default value is true.    | `true` |
+|   mode  |   string       |   Can be either "normal" or "preparation". If "preparation" then graphs will be built and the service will be shut down afterwards.    | `"normal"`  |
 |   description  |   string       |      | "This is a routing file from openrouteservice" |
-|   name  |   string       |      | "openrouteservice routing" |
-|   sources  |   list       |  the osm file to be used, formats supported are `.osm`, `.osm.gz`, `.osm.zip` and `.pbf`    | ["heidelberg.osm.gz"] |
-|   init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | 2 |
-|   attribution  |    string     |     | "openrouteservice.org, OpenStreetMap contributors" |
+|   name  |   string       |      | `"openrouteservice"` |
+|   sources  |   list       |  the osm file to be used, formats supported are `.osm`, `.osm.gz`, `.osm.zip` and `.pbf`    | `["heidelberg.osm.gz"]` |
+|   init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | `2` |
+|   attribution  |    string     |     | `"openrouteservice.org, OpenStreetMap contributors"` |
 |   profiles  |    object     |     | [profiles](#orsservicesroutingprofiles) |
 
 ---
