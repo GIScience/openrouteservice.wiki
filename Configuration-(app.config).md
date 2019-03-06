@@ -20,15 +20,11 @@ This config file controls which geographic area is covered, which services are e
 |   ors.services.routing.description  |   string       |      | "This is a routing file from openrouteservice" |
 |   ors.services.routing.name  |   string       |      | "openrouteservice routing" |
 |   ors.services.routing.sources  |   list       |      | ["heidelberg.osm.gz"] |
+|   ors.services.routing.init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | 2 |
+|   ors.services.routing.attribution  |    string     |     | "openrouteservice.org, OpenStreetMap contributors" |
 
-# Enables or disables (true/false) the end-point. Default value is true.
-        
-        # The path to an OpenStreetMap data file.
-        sources: ["openrouteservice/src/main/files/heidelberg.osm.gz"],
-        # The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.
-        init_threads: 2,
-        attribution: "openrouteservice.org, OpenStreetMap contributors",
-        # Defines a set of routing profiles.
+
+       
 
 
 https://github.com/GIScience/openrouteservice/blob/1d2837a9d24cfad6840646069234f4f61c40bb57/openrouteservice/src/main/resources/app.config.sample
