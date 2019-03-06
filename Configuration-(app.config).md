@@ -176,21 +176,29 @@ This config file controls which geographic area is covered, which services are e
 |   maximum_locations    |  number |  Maximum number of locations in one request    |  2  |
 |   allow_compute_area    |  number |  Speficies whether area computation is allowed     | true   |
 
-        
-       
-        
-      
-
-
 ---
 
 #### ors.services.matrix
 
+| key | type | description | value |
+|-----|------|-------------|-------| 
+|   enabled    |  boolean |   Enables or disables (true/false) the end-point (default: true)   |   true  |
+|   maximum_locations    |  number |   Maximum dimension of the result matrix. In other words, the maximum possible length of a row or a column in the matrix   |   100  |
+|   maximum_locations_flexible    |  number |   Maximum dimension of the result matrix when using custom profiles that do not support contraction hierarchies  |   25  |
+|   maximum_search_radius    |  number |   Maximum allowed distance between the requested coordinate and a point on the nearest road. The value is measured in meters  |   5000  |
+|   maximum_visited_nodes    |  number |   Maximum allowed number of visited nodes in shortest path computation. This threshold is applied only for Dijkstra algorithm  |   100000  |
+|   allow_resolve_locations    |  number |   Specifies whether the name of a nearest street to the location can be resolved or not. Default value is true  |   true  |
+|   attribution    |  string |   Specifies whether the name of a nearest street to the location can be resolved or not. Default value is true  |   "openrouteservice.org, OpenStreetMap contributors"  |
+        
 ---
 
 #### ors.services.logging
 
+| key | type | description | value |
+|-----|------|-------------|-------| 
+|   enabled    |  boolean |   Enables or disables (true/false) the end-point (default: true)   |   true  |
+|   level_file    |  string |   |   "DEBUG_LOGGING.json"  |
+|   location    |  string |   |   "/var/log/ors"  |
+|   stdout    |  boolean |   |   true  |
+
 ---
-
-
-https://github.com/GIScience/openrouteservice/blob/1d2837a9d24cfad6840646069234f4f61c40bb57/openrouteservice/src/main/resources/app.config.sample
