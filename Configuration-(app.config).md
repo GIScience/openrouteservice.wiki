@@ -57,7 +57,7 @@ This config file controls which geographic area is covered, which services are e
 |-----|------|-------------|-------|      
 |   active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
 |   default_params    |  object |  Set parameters that is applied to every profile by default     |    [default_params](#orsservicesroutingprofilesdefault_params)  |
-|   profile-XXX    |  object |  Set parameters that is applied to the specific profile     |   [profile-XXX](#ors.services.routing.profiles.profile-XXX)  |
+|   profile-XXX    |  object |  Set parameters that is applied to the specific profile     |   [profile-XXX](#orsservicesrouting.profilesprofile-XXX)  |
 ---
 
 ##### ors.services.routing.profiles.default_params
@@ -73,7 +73,7 @@ This config file controls which geographic area is covered, which services are e
 |   maximum_segment_distance_with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   50000  |
 |   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
 |   preparation    |  object |  ...    |    [preparation](#ors.services.routing.profiles.default_params.preparation)  |
-|   execution    |  object |  ...    |    [execution](#ors.services.routing.profiles.default_params.execution)  |
+|   execution    |  object |  ...    |    [execution](#orsservicesroutingprofilesdefault_paramsexecution)  |
 
 ---
 
@@ -82,13 +82,13 @@ This config file controls which geographic area is covered, which services are e
 |-----|------|-------------|-------| 
 |   min_network_size    |  number |      |   200  |
 |   min_one_way_network_size    |  number |      |   200  |
-|   methods    |  object |      |   [methods](#ors.services.routing.profiles.default_params.preparation.methods)  |     
+|   methods    |  object |      |   [methods](#orsservicesroutingprofilesdefault_paramspreparationmethods)  |     
               
 ##### ors.services.routing.profiles.default_params.preparation.methods
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   ch    |  object |      |   [ch](#ors.services.routing.profiles.default_params.preparation.methods.ch)  |
-|   lm    |  object |      |   [lm](#ors.services.routing.profiles.default_params.preparation.methods.lm) |
+|   ch    |  object |      |   [ch](#orsservicesroutingprofilesdefault_paramspreparationmethodsch)  |
+|   lm    |  object |      |   [lm](#orsservicesroutingprofilesdefault_paramspreparationmethodslm) |
 
 ##### ors.services.routing.profiles.default_params.preparation.methods.ch
 
@@ -119,8 +119,8 @@ This config file controls which geographic area is covered, which services are e
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   ch    |  object |      |   [ch](#ors.services.routing.profiles.default_params.execution.methods.ch)  |
-|   lm    |  object |      |   [lm](#ors.services.routing.profiles.default_params.execution.methods.lm)  |
+|   ch    |  object |      |   [ch](#orsservicesroutingprofilesdefault_paramsexecutionmethodsch)  |
+|   lm    |  object |      |   [lm](#orsservicesroutingprofilesdefault_paramsexecutionmethodslm)  |
 
 ##### ors.services.routing.profiles.default_params.execution.methods.ch
 
