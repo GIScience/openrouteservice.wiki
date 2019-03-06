@@ -19,7 +19,7 @@ This config file controls which geographic area is covered, which services are e
 |   ors.services.routing.mode  |   string       |   Can be either "normal" or "preparation". If "preparation" then graphs will be built and the service will be shut down afterwards.    | "normal"  |
 |   ors.services.routing.description  |   string       |      | "This is a routing file from openrouteservice" |
 |   ors.services.routing.name  |   string       |      | "openrouteservice routing" |
-|   [pookie](#pookie) ors.services.routing.sources  |   list       |      | ["heidelberg.osm.gz"] |
+|   ors.services.routing.sources  |   list       |      | ["heidelberg.osm.gz"] |
 |   ors.services.routing.init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | 2 |
 |   ors.services.routing.attribution  |    string     |     | "openrouteservice.org, OpenStreetMap contributors" |
 
