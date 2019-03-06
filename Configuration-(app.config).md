@@ -8,10 +8,13 @@ This config file controls which geographic area is covered, which services are e
 |-----|------|-------------|-------|
 |  ors   |  object | describes the top level element         |   {..}     |
 |  ors.info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  {..}   |
+|  ors.logging  |  object |       |  {..}   |
 |   ors.services            |  object |            |    {..}    |  
 |   ors.services.routing            |  object |            |    {..}    | 
 |   ors.services.routing            |  object |            |    {..}    |   
 |   ors.services.routing.profiles |  object |            |    {..}    |  
+|   ors.services.isochrones            |  object |            |    {..}    | 
+|   ors.services.matrix            |  object |            |    {..}    | 
 
 ---
 
@@ -101,13 +104,20 @@ This config file controls which geographic area is covered, which services are e
 |-----|------|-------------|-------| 
 |   methods    |  object |      |   {...}  |
 
-##### ors.services.routing.profiles.default_params.execution.ch
+##### ors.services.routing.profiles.default_params.execution.methods
+
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   ch    |  object |      |   {...}  |
+|   lm    |  object |      |   {...}  |
+
+##### ors.services.routing.profiles.default_params.execution.methods.ch
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
 |   disabling_allowed    |  boolean |      |   true  |
 
-##### ors.services.routing.profiles.default_params.execution.lm
+##### ors.services.routing.profiles.default_params.execution.methods.lm
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
@@ -128,6 +138,7 @@ This config file controls which geographic area is covered, which services are e
 |-----|------|-------------|-------| 
 |   encoder_options    |  string |      |   "turn_costs=true|block_fords=false"  |
 |   elevation    |  boolean |      |   true  |
+|   maximum_distance | number |      | 100000 |
 |   ext_storages    |  object |      |   {..}  |
 
 ##### ors.services.routing.profiles.profile-XXX.parameters.ext_storages
@@ -138,10 +149,10 @@ This config file controls which geographic area is covered, which services are e
 |   WaySurfaceType    |  object |      |   {}  |
 |   HillIndex    |  object |      |   {}  |
 |   TrailDifficulty    |  object |      |   {}  |
-
-                   
-
-
+|   Wheelchair    |  object |      |   { KerbsOnCrossings: "true" }  |
+|   OsmId    |  object |      |   {}  |
+             
+---
        
 
 
