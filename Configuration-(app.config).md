@@ -13,9 +13,9 @@ This config file controls which geographic area is covered, which services are e
 ## ors
 | key | type | description | example value |
 |-----|------|-------------|-------|
-| info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  {...}   |
-| logging  |  object |       |  {...}   |
-| services   |  object |            |    {...}    |  
+| info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  [ors info](#ors.info)   |
+| logging  |  object |       |  [ors logging](#ors.logging)   |
+| services   |  object |            |   [ors services](#ors.services)    |  
 
 ---
 
