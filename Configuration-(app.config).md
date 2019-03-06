@@ -51,17 +51,21 @@ This config file controls which geographic area is covered, which services are e
 |   maximum_distance    |  number | The maximum allowed total distance of a route    |   100000  |
 |   maximum_segment_distance_with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   50000  |
 |   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
-|   maximum_waypoints   |  number | The maximum number of way points in a request    |   50  |
+|   preparation    |  object |  ...    |    {...}  |
 
-
-
-
-            # The parameters for the pre-processing stage.
-            preparation: {
-              min_network_size: 200,
-              min_one_way_network_size: 200,
-
-              methods: {
+## ors.services.routing.profiles.default_params.preparation
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   min_network_size    |  number |      |   200  |
+|   min_one_way_network_size    |  number |      |   200  |
+|   methods    |  object |      |   {...}  |     
+              
+## ors.services.routing.profiles.default_params.preparation.methods
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   lm    |  number |      |   200  |
+|   min_one_way_network_size    |  number |      |   200  |
+|   methods    |  object |      |   ```{
                 # Landmarks
                 lm: {
                   # Enables or disables landmarks features.
@@ -83,9 +87,10 @@ This config file controls which geographic area is covered, which services are e
                   active_landmarks: 8
                 }
               }
-            }
-          },
+            }```  |    
 
+
+          
 
 
        
