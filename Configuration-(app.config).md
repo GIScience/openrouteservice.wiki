@@ -19,7 +19,7 @@ This config file controls which geographic area is covered, which services are e
 |  ors.info.content_licence  |  string |           |  "LGPL 3.0"     |
 
 
-## Routing settings
+## Routing general settings
 | key | type | description | example value |
 |-----|------|-------------|-------|      
 |   ors.services.routing    |  object |             |     {..}   |
@@ -30,6 +30,65 @@ This config file controls which geographic area is covered, which services are e
 |   ors.services.routing.sources  |   list       |      | ["heidelberg.osm.gz"] |
 |   ors.services.routing.init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | 2 |
 |   ors.services.routing.attribution  |    string     |     | "openrouteservice.org, OpenStreetMap contributors" |
+
+
+## Routing profile settings
+| key | type | description | example value |
+|-----|------|-------------|-------|      
+|   ors.services.routing.profiles    |  object |             |     {..}   |
+|   ors.services.routing.active    |  list | Defines a list of active routing profiles. The element name XXX must correspond to a notation "profile-XXX", which is used in the following sections. Can be one or many of "car", "hgv", "bike-regular", "bike-mountain", "bike-road", "bike-electric", "walking", "hiking", "wheelchair"      |    ["car", "bike-regular"]  |
+|   ors.services.routing.default_params    |  object |  Set parameters that is applied to every profile by default.     |    {...}  |
+|   ors.services.routing.default_params.encoder_flags_size    |  number |  The number of bytes used for FlagEncoders    |   8  |
+
+
+         
+            # The root path to a directory for storing graphs.
+            graphs_root_path: "graphs",
+            # The name of an elevation provider. Possible values are multi, cgiar or srtm.
+            elevation_provider: multi,
+            # The path to a directory in which SRTM tiles will be stored.
+            elevation_cache_path: "cgiar_provider",
+            # keep elevation data once it has been downloaded
+            elevation_cache_clear: false,
+            # Specifies whether way names will be stored during the import or not.
+            instructions: true,
+            # The maximum allowed total distance of a route.
+            maximum_distance: 100000,
+            # The maximum allowed distance between two way points when dynamic weights are used.
+            maximum_segment_distance_with_dynamic_weights: 50000,
+            # The maximum number of way points in a request.
+            maximum_waypoints: 50,
+
+            # The parameters for the pre-processing stage.
+            preparation: {
+              min_network_size: 200,
+              min_one_way_network_size: 200,
+
+              methods: {
+                # Landmarks
+                lm: {
+                  # Enables or disables landmarks features.
+                  enabled: true,
+                  # The number of threads used to compute landmarks.
+                  threads: 1,
+                  # A pipe (|) separated list of weightings used for Landmarks.
+                  weightings: "fastest|shortest",
+                  # The number of landmarks.
+                  landmarks: 16
+                }
+              }
+            }
+            # The parameters for the execution stage.
+            execution: {
+              methods: {
+                lm: {
+                  disabling_allowed: true,
+                  active_landmarks: 8
+                }
+              }
+            }
+          },
+
 
 
        
