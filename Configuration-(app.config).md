@@ -3,13 +3,19 @@
 Configuration of setting up your own **openrouteservice** instance is made with a app.config file formatted as JSON.
 This config file controls which geographic area is covered, which services are enabled and for which routing profiles graphs will be built for.
 
-# Settings
+# app.config
 | key | type | description | example value |
 |-----|------|-------------|-------|
 |  ors   |  object | describes the top level element         |   {...}     |
-|  ors.info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  {...}   |
-|  ors.logging  |  object |       |  {...}   |
-|  ors.services   |  object |            |    {...}    |  
+
+---
+
+# ors
+| key | type | description | example value |
+|-----|------|-------------|-------|
+| info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  {...}   |
+| logging  |  object |       |  {...}   |
+| services   |  object |            |    {...}    |  
 
 ---
 
