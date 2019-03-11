@@ -8,4 +8,4 @@ clone the repository, running docker via the archive is currently not supported)
 cd docker && docker-compose up
 ```
 
-For more details, check the [docker installation guide](https://github.com/GIScience/openrouteservice/docker/README.md).
+For more details, check the [docker installation guide](https://github.com/GIScience/openrouteservice/blob/master/docker/README.md).
