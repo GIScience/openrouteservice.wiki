@@ -150,6 +150,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   encoder_options    |  string |      |  `"turn_costs=true\|block_fords=false"`  |
 |   elevation    |  boolean | This will enable the elevation information in the response   |   `true`  |
 |   maximum_distance | number |  Maximum distance a route can have in meters    | `100000` |
+|   maximum_snapping_radius | number | Maximum distance around a given coordinate to find connectable edges  | `100` |
 |   ext_storages    |  object |  Controls which external storages are enabled    |   [external storages](#orsservicesroutingprofilesprofile-XXXparametersext_storages)  |
 
 ##### ors.services.routing.profiles.profile-XXX.parameters.ext_storages
