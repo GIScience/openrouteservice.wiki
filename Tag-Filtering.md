@@ -104,7 +104,7 @@ The following are applicable only when no highway tag has been provided for the 
 | sidewalk=[no, none, separate, detached] AND highway=[trunk, trunk_link, primary, primary_link, secondary, secondary_link, tertiary, tertiary_link, road] | :heavy_check_mark: | | |
 | highway=ford OR ford=* | | | :heavy_check_mark: |
 | (bicycle=[designated, official] OR horse=[designated, official]) AND [foot, access, wheelchair]=[yes, designated, official, permissive, limited] | :heavy_check_mark: | | |
-| highway=[bridleway, cycleway] | | :heavy_check_mark: | |
+| highway=[bridleway, cycleway] | | | :heavy_check_mark: |
 | highway=[footway, pedestrian, living_street, residential, unclassified, service, trunk, trunk_link, primary, primary_link, secondary, secondary_link, tertiary, tertiary_link, road path, track] | | :heavy_check_mark: | |
 
 The following are applicable only when no highway tag has been provided for the way
