@@ -44,7 +44,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   enabled  |   boolean       |   Enables or disables (true/false) the end-point. Default value is true.    | `true` |
 |   mode  |   string       |   Can be either "normal" or "preparation". If "preparation" then graphs will be built and the service will be shut down afterwards.    | `"normal"`  |
 |   description  |   string       |      | `"This is a routing file from openrouteservice"` |
-|   name  |   string       |      | `"openrouteservice"` |
+|   routing_name  |   string       |   Specifies the gpx `name` tag that is returned in a gpx response   | `"openrouteservice"` |
 |   sources  |   list       |  the osm file to be used, formats supported are `.osm`, `.osm.gz`, `.osm.zip` and `.pbf`    | `["heidelberg.osm.gz"]` |
 |   init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | `2` |
 |   attribution  |    string     |     | `"openrouteservice.org, OpenStreetMap contributors"` |
