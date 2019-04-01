@@ -90,6 +90,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |-----|------|-------------|-------| 
 |   ch    |  object |  Settings for preprocessing contraction hierarchies    |   [ch](#orsservicesroutingprofilesdefault_paramspreparationmethodsch)  |
 |   lm    |  object |  Settings for preprocessing landmarks    |   [lm](#orsservicesroutingprofilesdefault_paramspreparationmethodslm) |
+|   core    |  object |  Settings for preprocessing landmarks    |   [core](#orsservicesroutingprofilesdefault_paramspreparationmethodscore) |
 
 ##### ors.services.routing.profiles.default_params.preparation.methods.ch
 
@@ -106,7 +107,17 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   enabled    |  boolean |      |   `true`  |
 |   threads    |  number |      |   `1`  |
 |   weightings  |  string |      | `"fastest\|shortest"` |
-|   landmarks  |  number |      |  `16` |
+|   landmarks  |  number | Total number of precomputed landmarks, the subset used during the query is set in [`active_landmarks`](#orsservicesroutingprofilesdefault_paramsexecutionmethodslm) |  `16` |
+
+##### ors.services.routing.profiles.default_params.preparation.methods.core
+
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   enabled    |  boolean |      |   `true`  |
+|   threads    |  number |      |   `1`  |
+|   weightings  |  string |      | `"fastest\|shortest"` |
+|   landmarks  |  number | Total number of precomputed landmarks, the subset used during the query is set in [`active_landmarks`](#orsservicesroutingprofilesdefault_paramsexecutionmethodscore) |  `32` |
+|   lmsets  |  string |  | `"highways,tollways;highways;tollways;country_193;allow_all"` |
 
 ---
 
@@ -122,6 +133,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |-----|------|-------------|-------| 
 |   ch    |  object |  Settings for using contraction hierarchies in routing   |   [ch](#orsservicesroutingprofilesdefault_paramsexecutionmethodsch)  |
 |   lm    |  object |  Settings for using landmarks in routing   |   [lm](#orsservicesroutingprofilesdefault_paramsexecutionmethodslm)  |
+|   core    |  object |  Settings for using landmarks in routing   |   [core](#orsservicesroutingprofilesdefault_paramsexecutionmethodscore)  |
 
 ##### ors.services.routing.profiles.default_params.execution.methods.ch
 
@@ -134,7 +146,14 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 | key | type | description | example value |
 |-----|------|-------------|-------| 
 |   disabling_allowed    |  boolean |      |   `true`  |
-|   active_landmarks    |  number |      |   `8`  |
+|   active_landmarks    |  number | Number of landmarks used for computing the route |   `8`  |
+
+##### ors.services.routing.profiles.default_params.execution.methods.core
+
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   disabling_allowed    |  boolean |      |   `true`  |
+|   active_landmarks    |  number | Number of landmarks used for computing the route |   `6`  |
 
 ---
 
