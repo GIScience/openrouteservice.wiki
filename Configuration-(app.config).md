@@ -216,8 +216,8 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 | key | type | description | example value |
 |-----|------|-------------|-------| 
 |   enabled    |  boolean |   Enables or disables (true/false) the end-point (default: true)   |   `true`  |
-|   maximum_locations    |  number |   Maximum dimension of the result matrix. In other words, the maximum possible length of a row or a column in the matrix   |   `100`  |
-|   maximum_locations_flexible    |  number |   Maximum dimension of the result matrix when using custom profiles that do not support contraction hierarchies  |   `25`  |
+|   maximum_routes    |  number |   Maximum dimension of the result matrix. In other words, the maximum possible length of a row or a column in the matrix   |   `100`  |
+|   maximum_routes_flexible    |  number |   Maximum dimension of the result matrix when using custom profiles that do not support contraction hierarchies  |   `25`  |
 |   maximum_search_radius    |  number |   Maximum allowed distance between the requested coordinate and a point on the nearest road. The value is measured in meters  |   `5000`  |
 |   maximum_visited_nodes    |  number |   Maximum allowed number of visited nodes in shortest path computation. This threshold is applied only for Dijkstra algorithm  |   `100000`  |
 |   allow_resolve_locations    |  number |   Specifies whether the name of a nearest street to the location can be resolved or not. Default value is true  |   `true`  |
