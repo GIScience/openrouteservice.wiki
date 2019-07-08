@@ -106,7 +106,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |-----|------|-------------|-------| 
 |   enabled    |  boolean |      |   `true`  |
 |   threads    |  number |      |   `1`  |
-|   weightings  |  string |      | `"fastest\|shortest"` |
+|   weightings  |  string |      | `"fastest,shortest"` |
 |   landmarks  |  number | Total number of precomputed landmarks, the subset used during the query is set in [`active_landmarks`](#orsservicesroutingprofilesdefault_paramsexecutionmethodslm) |  `16` |
 
 ##### ors.services.routing.profiles.default_params.preparation.methods.core
@@ -115,7 +115,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |-----|------|-------------|-------| 
 |   enabled    |  boolean |      |   `true`  |
 |   threads    |  number |      |   `1`  |
-|   weightings  |  string |      | `"fastest\|shortest"` |
+|   weightings  |  string |      | `"fastest,shortest"` |
 |   landmarks  |  number | Total number of precomputed landmarks, the subset used during the query is set in [`active_landmarks`](#orsservicesroutingprofilesdefault_paramsexecutionmethodscore) |  `32` |
 |   lmsets  |  string |  | `"highways,tollways;highways;tollways;country_193;allow_all"` |
 
