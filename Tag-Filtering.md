@@ -43,7 +43,7 @@ and the following addition rule:
 | --------------- |:------:|:------:|:-----------:|
 | _restrictions_=_restrictedValues_ AND !(_restrictions_=_intendedValues_) AND !([hgv, goods, bus, agricultural, forestry, delivery]=_intendedValues_) | :heavy_check_mark: | | |
 
-## Bike regular :bike:
+## cycling-regular :bike: - [cycling-mountain, cycling-road, cycling-electric]
 
 Definitions:  
 _restrictions_ = [bicycle, vehicle, access]  
@@ -60,12 +60,6 @@ _intendedValues_ = [yes, designated, official, permissive]
 |highway=ford OR ford=*| | | :heavy_check_mark: |
 |_restrictions_ = _restrictedValues_| :heavy_check_mark: | | |
 |ELSE * =* | | :heavy_check_mark: | |
-
-
-
-## Bike mountain :mountain: :bike:
-| Tag combination | Reject | Accept | Conditional |
-| --------------- |:------:|:------:|:-----------:|
 
 ## Foot
 | Tag combination | Reject | Accept | Conditional |
