@@ -53,8 +53,8 @@ _intendedValues_ = [yes, designated, official, permissive]
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
 (man_made=pier OR railway=platform OR (route=[shuttle_train, ferry] AND (bicycle=yes OR (bicycle!=* AND foot!=*)))) AND !(_restrictions_ = _restrictedValues_) | | :heavy_check_mark: | |
-
-highway!=[cycleway, path, footway, pedestrian, track, service, residential, living_street, steps, unclassified, road, trunk, trunk_link, primary, primary_link, secondary, secondary_link, tertiary, tertiary_link] | :heavy_check_mark: | | |
+| | | |
+|highway!=[cycleway, path, footway, pedestrian, track, service, residential, living_street, steps, unclassified, road, trunk, trunk_link, primary, primary_link, secondary, secondary_link, tertiary, tertiary_link] | :heavy_check_mark: | | |
 
 
 ## Bike mountain :mountain: :bike:
