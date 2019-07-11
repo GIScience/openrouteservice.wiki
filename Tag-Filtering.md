@@ -52,7 +52,7 @@ _restrictions_ = [bicycle, vehicle, access]
 
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
-(man_made=pier || railway=platform || (route=[shuttle_train, ferry] AND (bicycle=yes || (bicycle!=* AND foot!=*)))) AND !(_restrictions_ = _restrictedValues_) | :heavy_check_mark: | | |
+(man_made=pier OR railway=platform OR (route=[shuttle_train, ferry] AND (bicycle=yes OR (bicycle!=* AND foot!=*)))) AND !(_restrictions_ = _restrictedValues_) | :heavy_check_mark: | | |
 
 ## Bike mountain :mountain: :bike:
 | Tag combination | Reject | Accept | Conditional |
