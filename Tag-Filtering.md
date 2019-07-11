@@ -46,9 +46,9 @@ and the following addition rule:
 ## Bike regular :bike:
 
 Definitions:  
+_restrictions_ = [bicycle, vehicle, access]  
 _restrictedValues_ = [private, no, restricted, military, emergency]  
 _intendedValues_ = [yes, designated, official, permissive]  
-_restrictions_ = [bicycle, vehicle, access]  
 
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
