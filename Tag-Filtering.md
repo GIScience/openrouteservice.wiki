@@ -43,11 +43,18 @@ and the following addition rule:
 | --------------- |:------:|:------:|:-----------:|
 | _restrictions_=_restrictedValues_ AND !(_restrictions_=_intendedValues_) AND !([hgv, goods, bus, agricultural, forestry, delivery]=_intendedValues_) | :heavy_check_mark: | | |
 
-## Bike regular
+## Bike regular :bike:
+
+Definitions:  
+_restrictedValues_ = [private, no, restricted, military, emergency]  
+_intendedValues_ = [yes, designated, official, permissive]  
+_restrictions_ = [bicycle, vehicle, access]  
+
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
+(man_made=pier || railway=platform || (route=[shuttle_train, ferry] AND (bicycle=yes || (bicycle!=* AND foot!=*)))) AND !(_restrictions_ = _restrictedValues_) | :heavy_check_mark: | | |
 
-## Bike mountain
+## Bike mountain :mountain: :bike:
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
 
