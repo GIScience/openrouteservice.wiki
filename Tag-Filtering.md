@@ -59,7 +59,7 @@ _intendedValues_ = [yes, designated, official, permissive]
 |highway=[motorway, motorway_link] OR motorroad=yes| :heavy_check_mark: | | |
 |highway=ford OR ford=*| | | :heavy_check_mark: |
 |_restrictions_ = _restrictedValues_| :heavy_check_mark: | | |
-|ELSE *=*| | :heavy_check_mark: | |
+|ELSE * =* | | :heavy_check_mark: | |
 
 
 
