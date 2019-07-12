@@ -55,10 +55,9 @@ _intendedValues_ = [yes, designated, official, permissive]
 (man_made=pier OR railway=platform OR (route=[shuttle_train, ferry] AND (bicycle=yes OR (bicycle!=* AND foot!=*)))) AND !(_restrictions_ = _restrictedValues_) | | :heavy_check_mark: | |
 |highway!=[cycleway, path, footway, pedestrian, track, service, residential, living_street, steps, unclassified, road, trunk, trunk_link, primary, primary_link, secondary, secondary_link, tertiary, tertiary_link] | :heavy_check_mark: | | |
 |sac_scale=hiking AND highway=cycleway| | :heavy_check_mark: | |
-|cycling-regular, cycling-electric: sac_scale=hiking | :heavy_check_mark:  | | |
-|cycling-road: sac_scale=hiking | :heavy_check_mark:  | | |
-|cycling-mountain: sac_scale=hiking | :heavy_check_mark:  | | |
-
+|cycling-regular, cycling-electric: sac_scale IS NOT NULL AND sac_scale!=hiking | :heavy_check_mark:  | | |
+|cycling-road: sac_scale IS NOT NULL | :heavy_check_mark:  | | |
+|cycling-mountain: sac_scale IS NOT NULL AND sac_scale!=[hiking, mountain_hiking, demanding_mountain_hiking, alpine_hiking] | :heavy_check_mark:  | | |
 |bicycle=_intendedValues_ OR bicycle=dismount OR highway=cycleway OR bicycle_road=yes | | :heavy_check_mark: | |
 |highway=[motorway, motorway_link] OR motorroad=yes| :heavy_check_mark: | | |
 |highway=ford OR ford=*| | | :heavy_check_mark: |
