@@ -73,6 +73,8 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   maximum_segment_distance_<br>with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   `50000`  |
 |   maximum_waypoints   |  number | The maximum number of way points in a request    |   `50`  |
 |   maximum_snapping_radius | number | Maximum distance around a given coordinate to find connectable edges   | `100`    |
+|   maximum_distance_alternative_routes   |  number | The maximum allowed total distance of a route for the alternative route algo      |   `100000`  |
+|   maximum_alternative_routes   |  number | The maximum number of alternative routes in a request    |   `3`  |
 |   preparation    |  object |  ...    |    [preparation](#ors.services.routing.profiles.default_params.preparation)  |
 |   execution    |  object |  ...    |    [execution](#orsservicesroutingprofilesdefault_paramsexecution)    |    `100` 
 
