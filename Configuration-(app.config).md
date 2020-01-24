@@ -73,6 +73,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   maximum_segment_distance_<br>with_dynamic_weights    |  number | The maximum allowed distance between two way points when dynamic weights are used    |   `50000`  |
 |   maximum_waypoints   |  number | The maximum number of way points in a request    |   `50`  |
 |   maximum_snapping_radius | number | Maximum distance around a given coordinate to find connectable edges   | `100`    |
+|   maximum_distance_round_trip_routes   |  number | The maximum allowed total distance of a route for the round trip algo      |   `100000`  |
 |   maximum_distance_alternative_routes   |  number | The maximum allowed total distance of a route for the alternative route algo      |   `100000`  |
 |   maximum_alternative_routes   |  number | The maximum number of alternative routes in a request    |   `3`  |
 |   maximum_avoid_polygon_area   |  number | The maximum allowed total area of a polygon in square kilometers, optional      |   `2.5`  |
