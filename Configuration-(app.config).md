@@ -76,8 +76,8 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   maximum_distance_round_trip_routes   |  number | The maximum allowed total distance of a route for the round trip algo      |   `100000`  |
 |   maximum_distance_alternative_routes   |  number | The maximum allowed total distance of a route for the alternative route algo      |   `100000`  |
 |   maximum_alternative_routes   |  number | The maximum number of alternative routes in a request    |   `3`  |
-|   maximum_avoid_polygon_area   |  number | The maximum allowed total area of a polygon in square kilometers, optional      |   `2.5`  |
-|   maximum_avoid_polygon_extent   |  number | The maximum extent (i.e. envelope side length) of a polygon in kilometers, optional    |   `1.5`  |
+|   maximum_avoid_polygon_area   |  number | The maximum allowed total area of a polygon in square kilometers, optional      |   `200000000`  |
+|   maximum_avoid_polygon_extent   |  number | The maximum extent (i.e. envelope side length) of a polygon in kilometers, optional    |   `20000`  |
 |   preparation    |  object |  ...    |    [preparation](#ors.services.routing.profiles.default_params.preparation)  |
 |   execution    |  object |  ...    |    [execution](#orsservicesroutingprofilesdefault_paramsexecution)    |    `100` 
 
@@ -178,6 +178,9 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   maximum_snapping_radius | number | Maximum distance around a given coordinate to find connectable edges  | `100` |
 |   maximum_distance_round_trip_routes   |  number | The maximum allowed total distance of a route for the round trip route algo      |   `100000`  |
 |   maximum_distance_alternative_routes   |  number | The maximum allowed total distance of a route for the alternative route algo      |   `100000`  |
+|   maximum_alternative_routes   |  number | The maximum number of alternative routes in a request    |   `3`  |
+|   maximum_avoid_polygon_area   |  number | The maximum allowed total area of a polygon in square kilometers, optional      |   `200000000`  |
+|   maximum_avoid_polygon_extent   |  number | The maximum extent (i.e. envelope side length) of a polygon in kilometers, optional    |   `20000`  |
 |   ext_storages    |  object |  Controls which external storages are enabled    |   [external storages](#orsservicesroutingprofilesprofile-XXXparametersext_storages)  |
 
 ##### ors.services.routing.profiles.profile-XXX.parameters.ext_storages
