@@ -176,6 +176,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   elevation    |  boolean | This will enable the elevation information in the response   |   `true`  |
 |   maximum_distance | number |  Maximum distance a route can have in meters    | `100000` |
 |   maximum_snapping_radius | number | Maximum distance around a given coordinate to find connectable edges  | `100` |
+|   maximum_distance_round_trip_routes   |  number | The maximum allowed total distance of a route for the round trip route algo      |   `100000`  |
 |   maximum_distance_alternative_routes   |  number | The maximum allowed total distance of a route for the alternative route algo      |   `100000`  |
 |   ext_storages    |  object |  Controls which external storages are enabled    |   [external storages](#orsservicesroutingprofilesprofile-XXXparametersext_storages)  |
 
