@@ -14,8 +14,10 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 | key | type | description | example value |
 |-----|------|-------------|-------|
 | info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  [info](#orsinfo)   |
-| logging  |  object | the logging properties      |  [logging](#orslogging)   |
 | services   |  object |   an object comprising the services       |   [services](#orsservices)    |  
+| logging  |  object | the logging properties      |  [logging](#orslogging)   |
+| system_message   |  list |   List of system message objects       |   [system messages](#orssystem_message)    |  
+ 
 
 ---
 
