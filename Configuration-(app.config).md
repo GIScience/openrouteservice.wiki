@@ -235,7 +235,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
         
 ---
 
-#### ors.services.logging
+#### ors.logging
 
 | key | type | description | example value |
 |-----|------|-------------|-------| 
@@ -245,5 +245,58 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   stdout    |  boolean |   |   `true`  |
 
 ---
+#### ors.system_message 
+Array of message objects where each has
 
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   active    |  boolean |Enables or disables this message|   `true`  |
+|   text  |  string |The message text|  `"The message text"` |
+|   condition    |  object |omittable; may contain any of the conditions from the table below|    |
+
+| condition | value | description |
+|-----------|-------|-------------|
+|time_before|ISO 8601 datetime string|message sent if server local time is before given point in time|
+|time_after|ISO 8601 datetime string|message sent if server local time is after given point in time|
+|api_version|1 or 2|message sent if API version requested through matches value|
+|api_format|String with output formats ("json", "geojson", "gpx"), comma separated|message sent if requested output format matches value|
+|request_service|String with service names ("routing", "matrix", "isochrones"), comma separated |message sent if requested service matches one of the given names|
+|request_profile|String with profile names, comma separated|message sent if requested profile matches one of the given names|
+|request_preference|String with preference (weightings for routing, metrics for matrix, rangetype for isochrones) names, comma separated|message sent if requested preference matches one of the given names|
+
+##### Example:
+```
+system_message: [
+    {
+        active: true,
+        text: "This message would be sent with every routing bike fastest request. E.g. 'The fastest weighting for cycling profiles is deprecated, use recommended weighting instead. API will be kept for compatibility until release of version 7.0.'",
+        condition: {
+            "request_service": "routing",
+            "request_profile": "cycling-regular,cycling-mountain,cycling-road,cycling-electric",
+            "request_preference": "fastest"
+        }
+    },
+    {
+        active: true,
+        text: "This message would be sent with every request for geojson response.",
+        condition: {
+            "api_format": "geojson"
+        }
+    },
+    {
+        active: true,
+        text: "This message would be sent with every request on API v1 from January 2020 until June 2050. E.g. 'The V1 API is deprecated. You should switch to using the V2 API.'",
+        condition: {
+            "api_version": "1",
+            "time_after": "2020-01-01T00:00:00Z",
+            "time_before": "2050-06-01T00:00:00Z"
+        }
+    },
+    {
+        active: true,
+        text: "This message would be sent with every request. E.g. 'Scheduled downtime due to version upgrade on March 15th 2020, 12:00 AM CET for approx. 3 hours.'"
+    }
+]
+```
+---
 compare with https://github.com/GIScience/openrouteservice/blob/1d2837a9d24cfad6840646069234f4f61c40bb57/openrouteservice/src/main/resources/app.config.sample
