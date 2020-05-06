@@ -50,6 +50,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   sources  |   list       |  the osm file to be used, formats supported are `.osm`, `.osm.gz`, `.osm.zip` and `.pbf`    | `["heidelberg.osm.gz"]` |
 |   init_threads  |    number     |  The number of threads used to initialize (build/load) graphs. Higher numbers requires more RAM.   | `2` |
 |   attribution  |    string     |     | `"openrouteservice.org, OpenStreetMap contributors"` |
+|   elevation_preprocessed  |   boolean       |   Enables or disables reading ele tags for nodes. Default value is false. If enabled, GH's elevation lookup is prevented and all nodes without ele tag will default to 0. Experimental, for use with the ORS preprocessor | `false` |
 |   profiles  |    object     |     | [profiles](#orsservicesroutingprofiles) |
 
 ---
