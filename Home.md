@@ -8,6 +8,7 @@
 
 **3. [Documentation](Documentation)**
  * API documentation
+ * [Travel Speeds](Travel-speeds)
  * [Tag Filtering](Tag-Filtering)
 
 **4. [Contributing](Contributing)**
