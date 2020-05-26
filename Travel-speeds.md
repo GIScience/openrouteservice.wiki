@@ -3,6 +3,8 @@
 # Travel speeds
 A main component that determines things such as fastest routes and the travel time for isochrones and route instructions is travel speed. This value is determined differently depending on the profile and can be affected by a number of aspects.
 
+More information about the individual components and assigned speeds can be found in the more detailed [documentation](https://github.com/GIScience/openrouteservice-docs/blob/master/README.md#travel-time-calculation).
+
 ## Driving profiles (car and HGV)
 The base travel speed for any road is based on a cascading assessment:
 1. When an tag explicitly stating the speed limit for a road is present on the way in OSM (`maxspeed` or `maxspeed:forward / maxspeed:backward`), this is used as the base speed.
