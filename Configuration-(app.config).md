@@ -83,7 +83,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   maximum_avoid_polygon_extent   |  number | The maximum extent (i.e. envelope side length) of a polygon in kilometers, optional    |   `20000`  |
 |   location_index_resolution   |   number   |   The minimum resolution in meters of tiles in the location index. Lower values yield faster queries at a cost of increased memory requirements. Reducing the resolution reduces the lookup radius which can be compensated by increasing `location_index_search_iterations`. Corresponds to GraphHopper's `index.high_resolution` configuration parameter.    |   `500` (default)   |
 |   location_index_search_iterations   |   number   |   The maximum number of iterations performed in coordinates lookup. Higher values yield a broader search area, but might reduce query performance. It only affects the storage lookup but not its layout so changing this parameter does not require rebuilding the location index. Corresponds to GraphHopper's `index.max_region_search` configuration parameter.   |   `4` (default)   |
-|   maximum_speed   |   number   |   Specifies the minimum speed that an edge must have in order to be included in the core.   |   '80' (default)   | 
+|   maximum_speed   |   number   |   Specifies the minimum speed an edge must have in order to be included in the core.   |   `80` (default)   | 
 |   preparation    |  object |  ...    |    [preparation](#ors.services.routing.profiles.default_params.preparation)  |
 |   execution    |  object |  ...    |    [execution](#orsservicesroutingprofilesdefault_paramsexecution)    |    `100` 
 
