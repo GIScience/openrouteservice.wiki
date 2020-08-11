@@ -132,6 +132,15 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   landmarks  |  number | Total number of precomputed landmarks, the subset used during the query is set in [`active_landmarks`](#orsservicesroutingprofilesdefault_paramsexecutionmethodscore) |  `32` |
 |   lmsets  |  string |  | `"highways,tollways;highways;tollways;country_193;allow_all"` |
 
+##### ors.services.routing.profiles.default_params.preparation.methods.fastisochrone
+
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   enabled    |  boolean |      |   `true`  |
+|   threads    |  number |      |   `1`  |
+|   weightings  |  string |      | `"recommended,shortest"` |
+|   maxcellnodes  |  number | Maximum number of nodes allowed in single isochrone cell | `5000` |
+
 ---
 
 ##### ors.services.routing.profiles.default_params.execution
@@ -226,6 +235,14 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   maximum_intervals    |  number |  Maximum number of intervals/isochrones computed for each location    |   `10` |
 |   maximum_locations    |  number |  Maximum number of locations in one request    |  `2`  |
 |   allow_compute_area    |  number |  Speficies whether area computation is allowed     | `true`  |
+
+##### ors.services.isochrones.fastisochrones
+
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   maximum_range_distance    |  list |  Possible values for maximum_range_distance and maximum_range_time are an integer or a list of values specifically defined for each profile    | `[{profiles: "any", value: 50000}, {profiles: "driving-car, driving-hgv", value: 100000}]`   |
+|   maximum_range_time    |  list |      |  `[{profiles: "any", value: 18000},{profiles: "driving-car, driving-hgv", value: 3600}]`   |
+
 
 ---
 
