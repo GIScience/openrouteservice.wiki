@@ -6,3 +6,4 @@
 * [Tag Filtering](Tag-Filtering)
 * Request Enums
   * Country codes
+* [Extra Info Availability](Extra-Info-Availability)
