@@ -3,6 +3,7 @@
  * [Building from source](Building-from-Source)
  * [System Requirements](System-Requirements)
  * [Configuration-(app.config)](Configuration-(app.config)) 
+ * [Advanced Docker Setup](Advanced-Docker-Setup)
 
 **2. Data**
 
