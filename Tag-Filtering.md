@@ -66,7 +66,7 @@ _intendedValues_ = [yes, designated, official, permissive]
 ## Foot
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
-| sac_scale!=[hiking, mountain_hiking, demanding_mountain_hiking, alpine_hiking] | :heavy_check_mark: | | |
+| sac_scale!=[hiking] | :heavy_check_mark: | | |
 | foot=[yes, designated, official, permissive] | | :heavy_check_mark: | |
 | foot=[private, no, restricted, military, emergency] | | | :heavy_check_mark: |
 | access=[private, no, restricted, military, emergency] | | | :heavy_check_mark: |
@@ -86,6 +86,7 @@ The following are applicable only when no highway tag has been provided for the 
 ## Hiking
 | Tag combination | Reject | Accept | Conditional |
 | --------------- |:------:|:------:|:-----------:|
+| sac_scale!=[hiking, mountain_hiking, demanding_mountain_hiking, alpine_hiking] | :heavy_check_mark: | | |
 | foot=[yes, designated, official, permissive] | | :heavy_check_mark: | |
 | foot=[private, no, restricted, military, emergency] | | | :heavy_check_mark: |
 | access=[private, no, restricted, military, emergency] | | | :heavy_check_mark: |
