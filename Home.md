@@ -8,9 +8,10 @@
 **2. Data**
 
 **3. [Documentation](Documentation)**
- * API documentation
+ * [API documentation](API-Documentation)
  * [Travel Speeds](Travel-speeds)
  * [Tag Filtering](Tag-Filtering)
+ * [Extra Info Availability](Extra-Info-Availability)
 
 **4. [Contributing](Contributing)**
  * [Code](Contributing-Code)
