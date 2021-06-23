@@ -16,6 +16,18 @@ If you need to install without Docker, on an Ubuntu 16.04 system (also generally
 After you have packaged openrouteservice, there are two options for running it. One is to run the `mvn tomcat7:run` command which triggers a self contained Tomcat instance, but this is more restrictive in terms of settings for Tomcat. The other is to install and run Tomcat 8 as described next:
 
   1. Install Tomcat 8 using `sudo apt-get install tomcat8`.
+
+     Note that it might not be available in the lastest repositories of your distribution anymore.
+     In that case, add the following line(s) to your `/etc/apt/sources.list`:
+     ```
+     debian:  deb http://ftp.de.debian.org/debian/ stretch main
+              deb http://security.debian.org/ stretch/updates main
+
+     ubuntu:  deb http://de.archive.ubuntu.com/ubuntu bionic main universe
+              deb http://de.archive.ubuntu.com/ubuntu bionic-security main universe
+     ```
+     For more details, visit [the debian wiki](https://wiki.debian.org/SourcesList) on the `sources.list`-format.
+
   2. If you want to use system settings (i.e. Java heap size) other than the default, then you need to add these to the `/usr/share/tomcat8/bin/setenv.sh` file. If the file is not present, then you can create it. The settings generally used on our servers are similar to:
     
 ```bash
