@@ -180,7 +180,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
    
 | key | type | description | example value |
 |-----|------|-------------|-------| 
-|   encoder_options    |  string |      |  `"turn_costs=true\|block_fords=false"`  |
+|   encoder_options    |  string |      |  `"turn_costs=true\|block_fords=false"` [encoder options](#orsservicesroutingprofilesprofile-xxxparametersencoder_options) |
 |   elevation    |  boolean | This will enable the elevation information in the response   |   `true`  |
 |   maximum_distance | number |  Maximum distance a route can have in meters    | `100000` |
 |   maximum_snapping_radius | number | Maximum distance around a given coordinate to find connectable edges  | `100` |
@@ -190,6 +190,13 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   maximum_avoid_polygon_area   |  number | The maximum allowed total area of a polygon in square kilometers, optional      |   `200000000`  |
 |   maximum_avoid_polygon_extent   |  number | The maximum extent (i.e. envelope side length) of a polygon in kilometers, optional    |   `20000`  |
 |   ext_storages    |  object |  Controls which external storages are enabled    |   [external storages](#orsservicesroutingprofilesprofile-XXXparametersext_storages)  |
+
+##### ors.services.routing.profiles.profile-XXX.parameters.encoder_options
+
+| key | type | description | example value |
+|-----|------|-------------|-------| 
+|   problematic_speed_factor    |  number | For wheelchair profile only! Travel speeds on edges classified as problematic for wheelchair users are multiplied by this factor, use to set slow traveling speeds on such ways   |   `problematic_speed_factor=0.7`  |
+|   preferred_speed_factor    |  number | For wheelchair profile only! Travel speeds on edges classified as preferrable for wheelchair users are multiplied by this factor, use to set faster traveling speeds on such ways   |   `preferred_speed_factor=1.2`  |
 
 ##### ors.services.routing.profiles.profile-XXX.parameters.ext_storages
    
