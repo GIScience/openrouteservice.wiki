@@ -14,6 +14,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 | key | type | description | example value |
 |-----|------|-------------|-------|
 | info  |  object | the topmost element to provide basic information about the service for signing and information purposes           |  [info](#orsinfo)   |
+| api_settings | object | general api specific settings | [api settings](#orsapi_settings) |
 | services   |  object |   an object comprising the services       |   [services](#orsservices)    |  
 | logging  |  object | the logging properties      |  [logging](#orslogging)   |
 | system_message   |  list |   List of system message objects       |   [system messages](#orssystem_message)    |  
@@ -29,6 +30,13 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |  author_tag  |  string |           |  `"openrouteservice"`    |
 |  content_licence  |  string |           |  `"LGPL 3.0"`     |
 
+---
+
+### ors.api_settings
+
+| key | type | description | example value |
+|-----|------|-------------|---------------|
+| allowed_origins | list(string) | Restricts access from web applications to specific domains. By default all are allowed (`["*"]`) | `["https://my.com", "https://domains.only"]` |
 ---
 
 ### ors.services
