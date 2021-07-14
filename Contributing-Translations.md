@@ -1,3 +1,7 @@
+## **The documentation for openrouteservice can now be found at [https://giscience.github.io/openrouteservice](https://giscience.github.io/openrouteservice). The information on this wiki will no longer be updated!**
+
+***
+
 [ :arrow_backward: Contributing](https://github.com/GIScience/openrouteservice/wiki/Contributing)
 # Translations
 If you notice any thing wrong with translations, or you want to add a new language to the openrouteservice instructions, please add/edit files in the [`src/main/resources/resources/locales`](https://github.com/GIScience/openrouteservice/tree/master/openrouteservice/src/main/resources/resources/locales) folder. You can use the [`ors_en.resources`](https://github.com/GIScience/openrouteservice/openrouteservice/src/main/resources/resources/locales/ors_en-US.resources) file as a template as to what information needs to be present.
