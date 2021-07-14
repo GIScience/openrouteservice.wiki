@@ -1,3 +1,7 @@
+## **The documentation for openrouteservice can now be found at [https://giscience.github.io/openrouteservice](https://giscience.github.io/openrouteservice). The information on this wiki will no longer be updated!**
+
+***
+
 [:arrow_backward:  Documentation](Documentation)
 
 # Moving from V1 API to V2
