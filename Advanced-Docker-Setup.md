@@ -1,3 +1,7 @@
+## **The documentation for openrouteservice can now be found at [http://giscience.github.io/openrouteservice](http://giscience.github.io/openrouteservice). The information on this wiki will no longer be updated!**
+
+***
+
 [:arrow_backward:  Installation and Usage](Installation-and-Usage)
 
 # Advanced Docker Setup 
