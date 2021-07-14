@@ -1,3 +1,7 @@
+## **The documentation for openrouteservice can now be found at [https://giscience.github.io/openrouteservice](https://giscience.github.io/openrouteservice). The information on this wiki will no longer be updated!**
+
+***
+
 Configuration of setting up your own **openrouteservice** instance is made with a app.config file formatted as JSON.
 This config file controls which geographic area is covered, which services are enabled and for which routing profiles graphs will be built for.
 In the following you will find the settings with descriptions which can be changed to your needs.
