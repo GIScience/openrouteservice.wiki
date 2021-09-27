@@ -272,6 +272,7 @@ An example `app.config` can be found [here](https://github.com/GIScience/openrou
 |   maximum_routes_flexible    |  number |   Maximum amount of routes for using custom profiles that do not support contraction hierarchies  |   `25`  |
 |   maximum_search_radius    |  number |   Maximum allowed distance between the requested coordinate and a point on the nearest road. The value is measured in meters  |   `5000`  |
 |   maximum_visited_nodes    |  number |   Maximum allowed number of visited nodes in shortest path computation. This threshold is applied only for Dijkstra algorithm  |   `100000`  |
+|   u_turn_cost    |  number |   Cost of a u turn. Value -1 sets infinite u turn cost.  |   `0`  |
 |   allow_resolve_locations    |  number |   Specifies whether the name of a nearest street to the location can be resolved or not. Default value is true  |   `true`  |
 |   attribution    |  string |   Specifies whether the name of a nearest street to the location can be resolved or not. Default value is true  |   `"openrouteservice.org, OpenStreetMap contributors"`  |
         
